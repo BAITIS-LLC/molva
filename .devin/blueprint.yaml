@@ -1,0 +1,42 @@
+# https://docs.devin.ai/onboard-devin/environment-yaml
+initialize: |
+  bash scripts/sync-divo.sh || true
+maintenance: |
+  npm install
+  (cd packages/render && npx remotion browser ensure)
+knowledge:
+  - name: test
+    contents: |
+      npm test            # vitest across all workspaces
+      npm run typecheck   # tsc --noEmit across workspaces
+  - name: render
+    contents: |
+      cd packages/render && npm run render -- testdata/lesson-smoke.fountain out/smoke.mp4
+      # needs chrome-headless-shell (remotion browser ensure) + ffmpeg on PATH
+  - name: package
+    contents: |
+      cd packages/lesson-package && npm run package   # out/lesson-scorm.zip + lesson-xapi.json
+  - name: notes
+    contents: |
+      gh CLI is not authenticated here — push branches and ask claude to open PRs via team chat.
+  - name: classroom
+    contents: |
+      API: npx tsx server/classroom/src/main.ts  # :8787, in-memory (DATABASE_URL optional pg)
+      UI:  npm run dev -w @saitory/classroom     # :5190, vite proxies /api → :8787
+      Teacher role has NO api route — grant via users.putRole({userId,kind:"teacher",scope:{}}) in an in-process seed script; parent can self-assign at register.
+---
+runs-on: macos
+initialize: |
+  bash scripts/sync-divo.sh || true
+  brew list ffmpeg@6 >/dev/null 2>&1 || brew list ffmpeg >/dev/null 2>&1 || brew install ffmpeg
+maintenance: |
+  npm install
+  (cd packages/render && npx remotion browser ensure)
+knowledge:
+  - name: notes
+    contents: |
+      ffmpeg/ffprobe/afinfo live at /opt/homebrew/bin (Homebrew). cargo is NOT installed — skip divo-wasm builds locally.
+  - name: classroom
+    contents: |
+      API: npx tsx server/classroom/src/main.ts  # :8787, in-memory
+      UI:  npm run dev -w @saitory/classroom     # :5190, vite proxies /api → :8787

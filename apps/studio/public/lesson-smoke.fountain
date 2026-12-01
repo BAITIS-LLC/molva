@@ -1,0 +1,62 @@
+Title: The Color of the Sky (smoke)
+Objective: Explain why the sky is blue.
+Lang: en
+Template: lesson-default
+
+.LESSON Hook
+
+PRESENTER
+Look up at the sky on a clear day. Why is it blue?
+
+[SCREEN text "WHY IS THE SKY BLUE?"]
+[BEAT 0:00]
+[CHAPTER "Hook"]
+
+.LESSON Why
+
+PRESENTER
+Short waves scatter hardest — blue and violet most of all.
+
+[SCREEN infographic chart scatter_by_color]
+[BEAT 0:10]
+[CHAPTER "Why"]
+
+.LESSON Concept
+
+PRESENTER
+Sunlight looks white, but it is a mix of every color.
+Air scatters short waves — blue — far more than red.
+
+[SCREEN infographic scheme sunlight_scatter]
+[SCREEN presenter corner]
+[BEAT 0:20]
+[CHAPTER "Concept"]
+
+.LESSON Demo
+
+PRESENTER
+Watch a beam in water with a drop of milk.
+
+[AI-DEMO milk_tank_scatter]
+[GESTURE point]
+[BEAT 0:30]
+[CHAPTER "Demo"]
+
+.LESSON Example
+
+PRESENTER
+Try it at home with a glass, some milk and a torch.
+
+[SCREEN infographic steps try_it]
+[BEAT 0:40]
+[CHAPTER "Example"]
+
+.LESSON Recap+Quiz
+
+PRESENTER
+Blue scatters most, red survives. Why is the sunset red?
+
+[SCREEN quiz sunset_red]
+[GESTURE nod]
+[BEAT 0:50]
+[CHAPTER "Quiz"]

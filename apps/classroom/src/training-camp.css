@@ -1,0 +1,8 @@
+.training-camp { max-width:1200px; margin-inline:auto; }
+.training-camp button { min-height:44px; overflow-wrap:anywhere; }
+.training-camp button:focus-visible { outline:3px solid var(--mor); outline-offset:3px; }
+.training-camp button[aria-pressed="true"] { box-shadow:0 3px 0 var(--genda-deep); }
+.training-boss-art { display:flex; justify-content:center; padding:20px; margin-bottom:16px; background:linear-gradient(180deg,var(--surface) 65%,var(--surface-sunk) 65%); border:2px solid var(--hairline); border-radius:14px; }
+.training-boss-art svg { max-width:100%; height:auto; }
+.training-camp .resp-sidebar-left,.training-camp .resp-sidebar-right { align-items:start; }
+@media(max-width:700px) { .training-camp { padding-inline:8px !important; } .training-camp input,.training-camp select { max-width:100%; min-width:0; } }

@@ -1,0 +1,25 @@
+/* Quiet scenery keeps the approved, saturated characters in the foreground. */
+.raid-arena .scene-teen { --scenery-ridge:#b7c5bd; --scenery-ruins:#a1aaa8; --scenery-floor:#e8d2b0; --scenery-stone:#c4b6a0; }
+.raid-arena .scene-teen .teen-distant-ridge { fill:var(--scenery-ridge); }
+:root[data-art] .raid .raid-arena .scene-teen .teen-ruins-far path { fill:var(--scenery-ruins); }
+:root[data-art] .raid .raid-arena .scene-teen .teen-ground { fill:var(--scenery-floor); }
+.raid-arena .scene-teen .teen-tiles { stroke:#736e66; opacity:.22; }
+:root[data-art] .raid .raid-arena .scene-teen .teen-tile-shade path { fill:var(--scenery-stone); opacity:.35; }
+:root[data-art] .raid .raid-arena .scene-teen .teen-stone { fill:var(--scenery-stone); stroke:#807b70; }
+.raid-arena .scene-teen .teen-cloud { opacity:.45; }
+.raid-arena .scene-teen .teen-tuft { opacity:.4; }
+:root[data-art="teen"] .raid.immersive[data-battle-mode] .raid-boss { --scene-a:#afcbd4; --scene-b:#d7e0d6; --scene-c:#e8d2b0; }
+.battle-backdrop { position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }
+.battle-backdrop .backdrop-base { fill:var(--comic-surface,var(--surface-sunk)); }
+.battle-backdrop .backdrop-architecture { fill:color-mix(in srgb,var(--mor) 8%,var(--comic-surface,var(--surface))); stroke:var(--hairline); }
+.backdrop-roguelike .backdrop-architecture { fill:none; }
+.battle-backdrop .backdrop-table { fill:color-mix(in srgb,var(--mor) 18%,var(--comic-surface,var(--surface))); }
+.battle-backdrop .backdrop-rim { stroke:color-mix(in srgb,var(--mor) 35%,var(--surface)); }
+.raid.immersive[data-battle-mode] .raid-arena::before,.raid.immersive[data-battle-mode] .raid-arena::after { display:none; }
+:root[data-art] .raid.immersive[data-battle-mode="card-battler"] .raid-boss { background:var(--comic-surface,var(--surface)); color:var(--comic-fg,var(--neel)); }
+:root[data-theme="night"] .raid-arena .scene-teen { --scenery-ridge:#34444e; --scenery-ruins:#46515b; --scenery-floor:#45434a; --scenery-stone:#56535b; }
+:root[data-art="teen"][data-theme="night"] .raid.immersive[data-battle-mode] .raid-boss { --scene-a:#202d3b; --scene-b:#34444e; --scene-c:#45434a; }
+@media(prefers-color-scheme:dark) {
+ :root:not([data-theme="day"]) .raid-arena .scene-teen { --scenery-ridge:#34444e; --scenery-ruins:#46515b; --scenery-floor:#45434a; --scenery-stone:#56535b; }
+ :root[data-art="teen"]:not([data-theme="day"]) .raid.immersive[data-battle-mode] .raid-boss { --scene-a:#202d3b; --scene-b:#34444e; --scene-c:#45434a; }
+}

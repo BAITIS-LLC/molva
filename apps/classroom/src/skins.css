@@ -1,0 +1,80 @@
+/* ==========================================================================
+ * Skins (skin.ts, docs/ADR-SKINS.md). The league theme (brand-molva.css) is the
+ * neutral skin; these blocks recolour it under <html data-skin>. Same token
+ * names, so every screen follows. Text pairs keep WCAG AA (tokens.test.ts).
+ * ========================================================================== */
+
+/* ---- Сигнал: universal cyber-fantasy, night teal and violet ---- */
+html[data-brand="molva"][data-skin="signal"] {
+  --chalk: #0E1222; --surface: #161B30; --surface-sunk: #0A0D18;
+  --neel: #F2F5FA; --neel-muted: #B5BCD3; --hairline: #2A3150;
+  --mor: #2DD4BF; --on-mor: #0B1020; --mor-deep: #148F80; --mor-bright: #7EEAD9;
+  --genda: #FBBF24; --on-genda: #0B1020; --genda-deep: #B8860B;
+  --rani: #A78BFA; --on-rani: #0B1020; --rani-deep: #6D4FC4; --rani-bright: #C4B5FD;
+  --success: #6EE7B7; --danger: #FF8FA3;
+  --surface-ledge: #080A14; --night-sky: #0B0F1C; --on-night: #F2F5FA; --on-night-muted: #B5BCD3;
+  --glow-reward: 0 0 0 4px rgba(251, 191, 36, 0.3);
+  --focus: #7EEAD9;
+}
+html[data-brand="molva"][data-skin="signal"] nav {
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--mor) 55%, transparent), 0 8px 20px -14px var(--mor);
+}
+html[data-brand="molva"][data-skin="signal"] .mv-hero { background: #17204A; }
+html[data-brand="molva"][data-skin="signal"] .mv-hero::after {
+  background: linear-gradient(to top, rgba(11, 16, 32, 0.96) 0%, rgba(11, 16, 32, 0.84) 30%, rgba(11, 16, 32, 0.3) 50%, rgba(11, 16, 32, 0) 64%);
+}
+html[data-brand="molva"][data-skin="signal"] .mv-hero p { color: #DCE6F5; }
+
+/* ---- Молва: the Slavic lore, forest green, gold and red thread ---- */
+html[data-brand="molva"][data-skin="slavic"] {
+  --chalk: #121A15; --surface: #1A2520; --surface-sunk: #0D1410;
+  --neel: #F3F6F1; --neel-muted: #B7C2B9; --hairline: #2C3B32;
+  --mor: #4CC98A; --on-mor: #0F1A13; --mor-deep: #2E8A5C; --mor-bright: #86E0B0;
+  --genda: #E8C468; --on-genda: #0F1A13; --genda-deep: #A8862F;
+  --rani: #E7765F; --on-rani: #0F1A13; --rani-deep: #A9483A; --rani-bright: #F3A08F;
+  --success: #86E0B0; --danger: #FF9478;
+  --surface-ledge: #09100C; --night-sky: #0E1611; --on-night: #F3F6F1; --on-night-muted: #B7C2B9;
+  --glow-reward: 0 0 0 4px rgba(232, 196, 104, 0.3);
+  --focus: #86E0B0;
+}
+/* a woven band under the header, like the edge of an embroidered towel: plain geometry, no symbols */
+html[data-brand="molva"][data-skin="slavic"] nav {
+  box-shadow: none;
+  border-bottom: 4px solid transparent;
+  border-image: repeating-linear-gradient(90deg, var(--mor) 0 12px, transparent 12px 16px, var(--rani) 16px 20px, transparent 20px 24px, var(--genda) 24px 28px, transparent 28px 32px) 4;
+}
+html[data-brand="molva"][data-skin="slavic"] .mv-hero { background: #1F5A3C; }
+html[data-brand="molva"][data-skin="slavic"] .mv-hero::after {
+  background: linear-gradient(to top, rgba(13, 20, 16, 0.96) 0%, rgba(13, 20, 16, 0.84) 30%, rgba(13, 20, 16, 0.3) 50%, rgba(13, 20, 16, 0) 64%);
+}
+html[data-brand="molva"][data-skin="slavic"] .mv-hero p { color: #E6EFE2; }
+@media (max-width: 720px) {
+  html[data-brand="molva"][data-skin="signal"] .mv-hero { background: #0E1028; }
+  html[data-brand="molva"][data-skin="slavic"] .mv-hero { background: #123322; }
+}
+
+/* ---- the picker in the header ---- */
+.skin-pick { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--neel-muted); }
+.skin-pick-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--mor); box-shadow: 0 0 0 2px color-mix(in srgb, var(--mor) 30%, transparent); }
+.skin-pick select { min-height: 36px; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--hairline); background: var(--surface-sunk); color: var(--neel); font: 600 13px var(--sans); }
+.skin-pick select:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.skin-pick.in-menu { display: none; }
+/* laptops: the brand, menu, picker and sign-in on the first row, the sections under them */
+@media (max-width: 1679px) and (min-width: 761px) {
+  html[data-brand="molva"] nav .nav-quick { order: 10; flex-basis: 100%; }
+}
+/* phones: the bar has no room; the picker moves to the top of the menu */
+@media (max-width: 760px) {
+  nav > .skin-pick { display: none; }
+  .skin-pick.in-menu { display: flex; justify-content: space-between; padding: 8px 10px 12px; margin-bottom: 6px; border-bottom: 1px solid var(--hairline); font-size: 14px; }
+  .skin-pick.in-menu select { min-width: 140px; font-size: 14px; }
+}
+
+/* ---- the skin's scene on project covers (ProjectCover.tsx) ---- */
+.cv-sign .cv-shade { opacity: .78; }
+.cv-sign .cv-shade2 { opacity: .56; }
+.cv-neon .cv-hole { fill: none; }
+.cv-thread .cv-hole { fill: #1F5A3C; }
+.cv-thread .cv-wire, .cv-thread .cv-wire * { fill: none; stroke: currentColor; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.cv-thread .cv-wire circle { fill: currentColor; stroke: none; }
+.cv-neon .cv-wire circle { fill: none; }

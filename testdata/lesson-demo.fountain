@@ -1,0 +1,65 @@
+Title: Why the Sky Is Blue
+Objective: Explain why daylight sky appears blue using scattering of light
+Lang: en
+Template: lesson-default
+Presenter: PRESENTER
+
+.LESSON Hook
+
+PRESENTER
+Look up at the sky on a clear day. Why is it blue?
+
+[SCREEN text "Why is the sky blue?"]
+[BEAT 0:00]
+[CHAPTER "Hook"]
+
+.LESSON Why
+
+PRESENTER
+This same physics is behind red sunsets and the haze over distant mountains.
+
+[SCREEN presenter full]
+[BEAT 0:20]
+[CHAPTER "Why it matters"]
+
+.LESSON Concept
+
+PRESENTER
+Sunlight looks white, but it is a mix of every color.
+
+[SCREEN infographic scheme sunlight_scatter]
+
+PRESENTER
+Air scatters short waves — blue — far more than red.
+
+[SCREEN text "Shorter waves scatter more"]
+[BEAT 0:50]
+[CHAPTER "The concept"]
+
+.LESSON Demo
+
+PRESENTER
+Watch a beam in water with a drop of milk: blue from the side, orange from the front.
+
+[AI-DEMO milk_tank_scatter]
+[BEAT 2:00]
+[CHAPTER "Demonstration"]
+
+.LESSON Example
+
+PRESENTER
+At sunset light crosses more air. The blue is gone; only red and orange remain.
+
+[SCREEN infographic steps sunset_geometry]
+[BEAT 4:00]
+[CHAPTER "Worked example"]
+
+.LESSON Recap+Quiz
+
+PRESENTER
+Blue scatters most, red survives. Why is the sunset red?
+
+[SCREEN text "Blue scatters most; red survives"]
+[SCREEN quiz sky_blue_q1]
+[BEAT 6:00]
+[CHAPTER "Recap"]

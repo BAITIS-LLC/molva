@@ -1,0 +1,20 @@
+<!-- @dsCard group="Game" height=290 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600&display=swap">
+<style>
+body{margin:0;background:var(--chalk);font-family:"Mukta",system-ui,sans-serif;color:var(--neel)}
+.row{display:flex;flex-wrap:wrap;gap:16px;padding:24px}
+.card{width:160px;background:var(--surface);border-radius:16px;border:3px solid var(--c);box-shadow:0 2px 0 rgba(35,33,94,.12);padding:8px;display:flex;flex-direction:column;gap:6px}
+.pic{aspect-ratio:4/3;background:var(--surface-sunk);border-radius:10px;display:grid;place-items:center;position:relative;overflow:hidden}
+.pic svg{width:56px;height:56px}
+.tag{position:absolute;right:6px;bottom:6px;font-size:11px;font-weight:600;background:var(--surface);color:var(--neel);border-radius:6px;padding:0 6px}
+.t{font-family:"Baloo 2",system-ui,sans-serif;font-weight:700;font-size:18px;line-height:22px;margin:0}
+.d{font-size:13px;line-height:18px;color:var(--neel-muted);margin:0}
+.r{font-size:12px;font-weight:600;color:var(--neel);display:flex;gap:6px;align-items:center}
+.r i{width:10px;height:10px;background:var(--c);transform:rotate(45deg);display:inline-block;border-radius:2px}
+.common{--c:var(--rarity-common)}.rare{--c:var(--rarity-rare)}.epic{--c:var(--rarity-epic)}.legend{--c:var(--rarity-legendary);box-shadow:0 0 0 4px rgba(245,164,0,.35)}
+</style>
+<div class="row">
+<div class="card common"><div class="pic"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="var(--mor)"/></svg></div><p class="t">Collision</p><p class="d">Walls stop you only if they have collision.</p><span class="r"><i></i>Common</span></div>
+<div class="card rare"><div class="pic"><svg viewBox="0 0 40 40"><path d="M20 4l16 16-16 16L4 20z" fill="var(--genda)"/></svg></div><p class="t">Key light</p><p class="d">One strong light shows the player where to go.</p><span class="r"><i></i>Rare</span></div>
+<div class="card legend"><div class="pic"><svg viewBox="0 0 40 40"><path d="M6 32h28L20 8z" fill="var(--rani)"/></svg><span class="tag">AI picture</span></div><p class="t">Trigger event</p><p class="d">Something happens when the player walks in.</p><span class="r"><i></i>Legendary</span></div>
+</div>

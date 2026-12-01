@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coyote time: 0, 80 и 150 мс</title>
+<!--
+  Учебная играбельная фигура (уровень 1) к тезису программной статьи журнала ГИКИ:
+  «читатель не чувствует разницу между 0, 80 и 150 мс допущения после схода с платформы».
+  Профиль журнала: один файл, без сети, без хранилища, клавиатура. Данные не собираются:
+  счётчики живут только в этой вкладке. Это пример, а не опубликованное исследование.
+-->
+<style>
+  html, body { margin: 0; background: #0e1222; color: #f2f5fa; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p { margin: 4px 0; color: #b5bcd3; }
+  canvas { display: block; width: 100%; background: #161b30; border-radius: 10px; outline: none; }
+  canvas:focus-visible { box-shadow: 0 0 0 3px #7eead9; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+  button { font: inherit; padding: 6px 14px; border-radius: 8px; border: 1px solid #2a3150; background: #0a0d18; color: #f2f5fa; cursor: pointer; }
+  button[aria-pressed="true"] { background: #2dd4bf; color: #0b1020; border-color: #2dd4bf; }
+  table { border-collapse: collapse; margin-top: 8px; }
+  td, th { padding: 4px 12px; border-bottom: 1px solid #2a3150; text-align: start; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Coyote time: 0, 80 и 150 мс</h1>
+  <p>Прыгайте через пропасти, отталкиваясь в самый последний момент. Меняйте допущение и сравните ощущение.</p>
+  <p><b>Управление:</b> ← → — бег, пробел или ↑ — прыжок, R — заново. Сначала щёлкните по полю.</p>
+  <div class="row" role="group" aria-label="Допущение после схода с края">
+    <button type="button" data-ms="0" aria-pressed="false">0 мс</button>
+    <button type="button" data-ms="80" aria-pressed="true">80 мс</button>
+    <button type="button" data-ms="150" aria-pressed="false">150 мс</button>
+  </div>
+  <canvas id="view" width="760" height="300" tabindex="0" aria-label="Уровень с пропастями"></canvas>
+  <table aria-label="Ваши попытки в этой вкладке">
+    <thead><tr><th>Допущение</th><th>Перепрыгнул</th><th>Упал</th></tr></thead>
+    <tbody id="stats"></tbody>
+  </table>
+  <p><b>Seed:</b> уровень фиксирован (пропасти 70, 90 и 110 px), скорость 220 px/с, гравитация 1500 px/с².</p>
+</main>
+<script>
+  var W = 760, H = 300, GROUND = 240;
+  // fixed level: platforms [x, width]
+  var PLATFORMS = [[0, 200], [270, 160], [520, 120], [750, 400]];
+  var SPEED = 220, JUMP = 520, GRAVITY = 1500;
+  var coyote = 80;
+  var stats = { 0: [0, 0], 80: [0, 0], 150: [0, 0] };
+  var keys = {};
+  var p;
+  function reset() { p = { x: 30, y: GROUND - 20, vy: 0, onGround: true, leftGroundAt: -1, gapsCleared: 0 }; }
+  reset();
+
+  function groundUnder(x) {
+    for (var i = 0; i < PLATFORMS.length; i++) {
+      var a = PLATFORMS[i][0], b = a + PLATFORMS[i][1];
+      if (x + 14 > a && x < b) return true;
+    }
+    return false;
+  }
+  function renderStats() {
+    var rows = "";
+    [0, 80, 150].forEach(function (ms) {
+      rows += "<tr><td>" + ms + " мс</td><td>" + stats[ms][0] + "</td><td>" + stats[ms][1] + "</td></tr>";
+    });
+    document.getElementById("stats").innerHTML = rows;
+  }
+  renderStats();
+
+  document.querySelectorAll("[data-ms]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      coyote = Number(b.dataset.ms);
+      document.querySelectorAll("[data-ms]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      reset(); canvas.focus();
+    });
+  });
+  var canvas = document.getElementById("view");
+  canvas.addEventListener("keydown", function (e) {
+    keys[e.key] = true;
+    if (e.key === " " || e.key === "ArrowUp") { tryJump(); e.preventDefault(); }
+    if (e.key === "r" || e.key === "R" || e.key === "к" || e.key === "К") reset();
+    if (e.key.indexOf("Arrow") === 0) e.preventDefault();
+  });
+  canvas.addEventListener("keyup", function (e) { keys[e.key] = false; });
+  canvas.addEventListener("pointerdown", function () { canvas.focus(); tryJump(); });
+
+  var clock = 0;
+  function tryJump() {
+    var grace = p.leftGroundAt >= 0 && (clock - p.leftGroundAt) * 1000 <= coyote;
+    if (p.onGround || grace) { p.vy = -JUMP; p.onGround = false; p.leftGroundAt = -1; }
+  }
+
+  var last = performance.now();
+  function step(now) {
+    var dt = Math.min(0.033, (now - last) / 1000); last = now; clock += dt;
+    var dir = (keys.ArrowRight ? 1 : 0) - (keys.ArrowLeft ? 1 : 0);
+    p.x = Math.max(0, p.x + dir * SPEED * dt);
+    var wasOn = p.onGround;
+    if (p.onGround && !groundUnder(p.x)) { p.onGround = false; p.leftGroundAt = clock; }
+    if (!p.onGround) {
+      p.vy += GRAVITY * dt; p.y += p.vy * dt;
+      if (p.vy > 0 && p.y >= GROUND - 20 && p.y < GROUND && groundUnder(p.x)) {
+        p.y = GROUND - 20; p.vy = 0; p.onGround = true;
+        if (!wasOn && p.x > 200) { var cleared = PLATFORMS.filter(function (q) { return q[0] < p.x; }).length - 1; if (cleared > p.gapsCleared) { stats[coyote][0]++; p.gapsCleared = cleared; renderStats(); } }
+      }
+      if (p.y > H) { stats[coyote][1]++; renderStats(); reset(); }
+    }
+    if (p.x > 860) reset();
+    draw();
+    requestAnimationFrame(step);
+  }
+  function draw() {
+    var c = canvas.getContext("2d");
+    c.clearRect(0, 0, W, H);
+    c.fillStyle = "#2a3150";
+    PLATFORMS.forEach(function (q) { c.fillRect(q[0], GROUND, q[1], H - GROUND); });
+    // the grace window, drawn past each edge
+    c.fillStyle = "rgba(45, 212, 191, 0.25)";
+    PLATFORMS.forEach(function (q) { c.fillRect(q[0] + q[1], GROUND, SPEED * coyote / 1000, 4); });
+    c.fillStyle = p.onGround ? "#2dd4bf" : "#a78bfa";
+    c.fillRect(p.x, p.y, 14, 20);
+    c.fillStyle = "#b5bcd3";
+    c.font = "14px system-ui, sans-serif";
+    c.fillText("Допущение: " + coyote + " мс", 12, 22);
+  }
+  requestAnimationFrame(step);
+</script>
+</body>
+</html>

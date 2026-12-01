@@ -1,0 +1,22 @@
+[package]
+name = "saitory-pc"
+version = "0.1.0"
+edition = "2021"
+description = "Saitory Урок — student PC app (offline, class-server pairing)"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-store = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ed25519-dalek = "2"
+sha2 = "0.10"
+rand = "0.8"
+base64 = "0.22"
+hex = "0.4"
+keyring = { version = "3", features = ["linux-native-sync-persistent", "windows-native", "apple-native", "sync"] }
+reqwest = { version = "0.12", features = ["rustls-tls"] }
+rustls = { version = "0.23", features = ["ring"] } # custom ServerCertVerifier — cert pinning (dangerous() is always available in 0.23)
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Game" height=150 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600&display=swap">
+<style>
+body{margin:0;background:var(--chalk);font-family:"Mukta",system-ui,sans-serif;color:var(--neel)}
+.row{display:flex;flex-wrap:wrap;gap:16px;padding:24px;align-items:center}
+.gb{font-family:"Baloo 2","Mukta",system-ui,sans-serif;font-weight:700;font-size:18px;line-height:24px;border:0;border-radius:999px;padding:12px 24px;cursor:pointer;transition:transform .08s,box-shadow .08s;display:inline-flex;gap:8px;align-items:center}
+.gb:focus-visible{outline:3px solid var(--mor);outline-offset:3px}
+.gb:active{transform:translateY(4px);box-shadow:none}
+.primary{background:var(--mor);color:var(--on-mor);box-shadow:0 4px 0 var(--mor-deep)}
+.reward{background:var(--genda);color:var(--on-genda);box-shadow:0 4px 0 var(--genda-deep)}
+.hero{background:var(--rani);color:var(--on-rani);box-shadow:0 4px 0 var(--rani-deep)}
+.quiet{background:var(--surface);color:var(--neel);box-shadow:0 4px 0 var(--surface-ledge);outline:1px solid var(--hairline)}
+.off{background:var(--surface-sunk);color:var(--neel-muted);cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){.gb{transition:none}.gb:active{transform:none}}
+</style>
+<div class="row">
+<button class="gb primary">Continue</button>
+<button class="gb reward"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l8 8-8 8-8-8z" fill="currentColor"/></svg>Claim card</button>
+<button class="gb hero">Face the boss</button>
+<button class="gb quiet">Replay</button>
+<button class="gb off" disabled>Locked</button>
+</div>

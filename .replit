@@ -1,0 +1,27 @@
+# МОЛВА on Replit — one process: API under /api, Classroom at /, Studio at /studio/.
+# Setup: docs/DEPLOY-replit.md
+modules = ["nodejs-24", "postgresql-16"]
+run = "npm run build:web && npm run start:web"
+entrypoint = "server/classroom/src/main.ts"
+
+[nix]
+channel = "stable-24_05"
+
+[env]
+REGION = "in"
+PORT = "8787"
+COURSE_FILE = "private/ue-level1.json"
+# the Replit proxy is the only peer; a demo audience needs more than 30 logins/min per path
+RATE_LIMIT_PER_MIN = "300"
+PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = "1"
+
+[deployment]
+# Reserved VM: one always-on instance. Not Autoscale — stores are in memory with
+# Postgres write-through, two instances would diverge.
+deploymentTarget = "gce"
+build = ["sh", "-c", "npm ci && npm run build:web"]
+run = ["sh", "-c", "npm run start:web"]
+
+[[ports]]
+localPort = 8787
+externalPort = 80

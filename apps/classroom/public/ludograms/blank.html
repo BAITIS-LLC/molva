@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Людограмма: шаблон</title>
+<!--
+  Шаблон людограммы под профиль загрузки журнала ГИКИ:
+  один файл, обычные скрипты (не модули), без внешних ресурсов и сети,
+  без постоянного хранилища браузера и cookies, управление с клавиатуры.
+  Картинки и звуки из ZIP подключайте так: img.src = asset('images/a.png').
+-->
+<style>
+  html, body { margin: 0; height: 100%; background: #111; color: #eee; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px; }
+  canvas { display: block; width: 100%; background: #1d1f27; border-radius: 8px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid #555; background: #222; color: #eee; }
+  button[aria-pressed="true"] { background: #2dd4bf; color: #111; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Название фигуры</h1>
+  <p>Одной фразой: какой тезис статьи читатель проверит здесь.</p>
+  <div class="row" role="group" aria-label="Условие">
+    <button type="button" data-cond="a" aria-pressed="true">Условие A</button>
+    <button type="button" data-cond="b" aria-pressed="false">Условие B</button>
+  </div>
+  <canvas id="view" width="720" height="360" tabindex="0" aria-label="Игровой модуль"></canvas>
+  <p id="log" aria-live="polite"></p>
+</main>
+<script>
+  // В плеере журнала есть GICI.assets.url; вне его — обычный относительный путь.
+  function asset(p) { return window.GICI && GICI.assets ? GICI.assets.url(p) : p; }
+  var cond = "a";
+  document.querySelectorAll("[data-cond]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      cond = b.dataset.cond;
+      document.querySelectorAll("[data-cond]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      document.getElementById("view").focus();
+    });
+  });
+  var ctx = document.getElementById("view").getContext("2d");
+  function frame() {
+    ctx.clearRect(0, 0, 720, 360);
+    ctx.fillStyle = "#eee";
+    ctx.fillText("Условие: " + cond, 16, 24);
+    requestAnimationFrame(frame);
+  }
+  frame();
+</script>
+</body>
+</html>

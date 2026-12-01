@@ -1,0 +1,24 @@
+<!-- @dsCard group="Game" height=300 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600&display=swap">
+<style>
+body{margin:0;background:var(--chalk);font-family:"Mukta",system-ui,sans-serif}
+.map{margin:16px;background:var(--night-sky);border-radius:24px;padding:20px 24px;color:var(--on-night)}
+h3{margin:0;font-family:"Baloo 2",system-ui,sans-serif;font-size:22px;line-height:28px}
+p{margin:2px 0 0;font-size:13px;color:var(--on-night-muted)}
+svg{display:block;width:100%;height:auto}
+.str{fill:none;stroke:var(--on-night);stroke-width:2;stroke-dasharray:4 6;opacity:.7}
+.done{fill:var(--mor-bright)} .cur{fill:var(--rani-bright)} .ring{fill:none;stroke:var(--rani-bright);stroke-width:2}
+.lock{fill:none;stroke:var(--on-night-muted);stroke-width:2} .boss{fill:var(--genda)}
+.tick{fill:none;stroke:var(--night-sky);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.lbl{fill:var(--on-night);font:600 12px Mukta,system-ui,sans-serif} .lblm{fill:var(--on-night-muted);font:600 12px Mukta,system-ui,sans-serif}
+</style>
+<div class="map">
+<h3>Arc 2 · The Lighthouse</h3><p>Carry the Moon up the hill and light the lamp.</p>
+<svg viewBox="0 0 640 170" role="img" aria-label="Lessons 4 and 5 done, lesson 6 current, lesson 7 locked, boss: island exam">
+<path class="str" d="M40 120 C120 40 180 40 230 100 S340 150 390 80 S500 30 590 70"/>
+<g transform="translate(40 120)"><rect class="done" x="-14" y="-14" width="28" height="28" rx="5" transform="rotate(45)"/><path class="tick" d="M-7 0l5 5 9-9"/></g><text class="lbl" x="22" y="160">4 Path</text>
+<g transform="translate(150 58)"><rect class="done" x="-14" y="-14" width="28" height="28" rx="5" transform="rotate(45)"/><path class="tick" d="M-7 0l5 5 9-9"/></g><text class="lbl" x="128" y="28">5 Stairs</text>
+<g transform="translate(262 116)"><rect class="ring" x="-21" y="-21" width="42" height="42" rx="7" transform="rotate(45)"/><rect class="cur" x="-14" y="-14" width="28" height="28" rx="5" transform="rotate(45)"/></g><text class="lbl" x="228" y="165">6 You are here</text>
+<g transform="translate(400 76)"><rect class="lock" x="-13" y="-13" width="26" height="26" rx="5" transform="rotate(45)"/></g><text class="lblm" x="380" y="122">7 Light</text>
+<g transform="translate(570 64)"><rect class="boss" x="-22" y="-22" width="44" height="44" rx="7" transform="rotate(45)"/></g><text class="lbl" x="536" y="122">Boss: Island exam</text>
+</svg></div>

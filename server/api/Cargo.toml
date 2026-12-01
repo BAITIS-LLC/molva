@@ -1,0 +1,10 @@
+[package]
+name = "saitory-api"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Planned (ADR-L1 D2): axum + divo-core via `git = ".../divo", branch = "base"`.
+# Std-only until the first server milestone so the crate builds with no network.
+
+[dependencies]

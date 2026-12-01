@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -20 400 580" width="800" height="1160">
+<defs>
+  <style>
+    .ink{stroke:#17131F;stroke-linecap:round;stroke-linejoin:round}
+    .l{stroke-width:6}.ll{stroke-width:8}.m{stroke-width:4.5}.s{stroke-width:3}.n{fill:none}
+  </style>
+  <clipPath id="face"><path d="M134 146Q130 84 200 80Q270 84 266 146Q264 184 232 206L206 222Q200 225 194 222L168 206Q136 184 134 146Z"/></clipPath>
+  <clipPath id="jk"><path d="M150 232Q200 220 250 232L264 352Q200 366 136 352Z"/></clipPath>
+</defs>
+<rect y="-20" width="400" height="580" fill="#FFF3DC"/>
+<!-- halftone burst -->
+<circle cx="200" cy="262" r="176" fill="#7FE3D2"/>
+<g fill="#2FBFA8" opacity=".55"><circle cx="80" cy="120" r="7"/><circle cx="104" cy="96" r="6"/><circle cx="60" cy="150" r="6"/><circle cx="330" cy="380" r="7"/><circle cx="350" cy="350" r="6"/><circle cx="306" cy="404" r="6"/><circle cx="130" cy="78" r="5"/><circle cx="356" cy="318" r="5"/></g>
+<ellipse cx="200" cy="522" rx="110" ry="14" fill="#17131F" opacity=".18"/>
+
+<!-- scarf tail -->
+<path class="ink l" d="M160 236Q110 236 78 262L96 270L70 288Q118 292 168 256Z" fill="#6B4CFF"/>
+<path d="M150 250Q112 262 84 282Q120 284 164 258Z" fill="#4A31C4"/>
+
+<g transform="translate(0 -16)"><!-- back hair: twin tails -->
+<path class="ink l" d="M130 110Q70 120 62 190Q58 250 86 300Q92 270 104 262Q100 300 122 330Q120 260 140 200Z" fill="#E8457A"/>
+<path d="M112 140Q84 190 100 260Q104 220 120 200Z" fill="#B82A5C"/>
+<path class="ink l" d="M270 110Q330 120 338 190Q342 250 314 300Q308 270 296 262Q300 300 278 330Q280 260 260 200Z" fill="#E8457A"/>
+<path d="M300 150Q322 200 306 262Q300 222 284 204Z" fill="#B82A5C"/>
+<circle class="ink m" cx="128" cy="112" r="10" fill="#FFD23F"/><circle class="ink m" cx="272" cy="112" r="10" fill="#FFD23F"/>
+<path class="ink l" d="M128 160Q116 96 160 76Q200 60 244 76Q284 96 272 160Z" fill="#E8457A"/>
+</g>
+<g transform="translate(0 22)"><!-- legs: wide stance, tapered, one knee bent -->
+<path class="ink l" d="M150 322Q128 372 118 438L150 446Q166 392 198 338Z" fill="#2B2440"/>
+<path d="M172 334Q150 388 138 443L150 446Q166 392 198 338Z" fill="#1B1630"/>
+<path class="ink l" d="M204 338Q236 366 250 392Q256 416 262 440L294 432Q290 396 276 372Q266 344 250 322Z" fill="#2B2440"/>
+<path d="M236 336Q262 370 270 398Q278 420 282 435L294 432Q290 396 276 372Q266 344 250 322Z" fill="#1B1630"/>
+<path class="ink m" d="M114 430L154 438L150 454L110 446Z" fill="#EAF6FF"/><path class="ink m" d="M258 432L296 422L300 438L262 448Z" fill="#EAF6FF"/>
+<!-- chunky sneakers -->
+<path class="ink l" d="M104 448L154 456Q160 478 152 494L74 494Q70 470 104 448Z" fill="#6B4CFF"/>
+<path class="ink m" d="M72 484L154 484L152 498L74 498Z" fill="#FFFFFF"/>
+<path class="ink m" d="M74 484Q78 470 96 468Q92 478 96 484Z" fill="#FFFFFF"/>
+<path class="ink s n" d="M112 460L134 464M108 470L130 474"/>
+<path class="ink l" d="M260 448L302 438Q332 456 336 486L262 494Q252 470 260 448Z" fill="#6B4CFF"/>
+<path class="ink m" d="M260 484L336 476L338 490L262 498Z" fill="#FFFFFF"/>
+<path class="ink m" d="M336 476Q334 462 318 458Q322 470 316 478Z" fill="#FFFFFF"/>
+<path class="ink s n" d="M276 456L298 452M278 466L300 462"/>
+
+</g>
+<path class="ink l" d="M146 236Q200 196 254 236Q232 252 200 252Q168 252 146 236Z" fill="#C9541A"/>
+<path class="ink l" d="M184 190L184 240L216 240L216 190Z" fill="#C98A55"/><path d="M204 192L214 192L214 238L204 238Z" fill="#A86A3C"/>
+<!-- left arm (on hip) -->
+<path class="ink l" d="M152 240Q108 266 106 316Q108 338 140 344L150 322Q132 318 138 300Q146 274 164 258Z" fill="#FF7A2F"/>
+<path class="ink m" d="M134 324Q152 320 158 334Q156 348 140 348Q126 342 134 324Z" fill="#C98A55"/>
+
+<!-- torso: tee + open jacket -->
+<path class="ink l" d="M150 232Q200 220 250 232L264 352Q200 366 136 352Z" fill="#FFF8EC"/>
+<g clip-path="url(#jk)">
+  <path d="M186 268l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z" fill="#FFB81A" class="ink s" transform="translate(14 0)"/>
+  <path d="M130 220L176 226L158 366L128 366Z" fill="#FF7A2F"/><path d="M270 220L224 226L242 366L272 366Z" fill="#FF7A2F"/>
+  <path d="M130 220L150 222L138 366L128 366Z" fill="#C9541A"/><path d="M252 226L270 220L272 366L248 366Z" fill="#C9541A"/>
+  <path class="ink m n" d="M176 226L158 362M224 226L242 362"/>
+  <rect x="130" y="318" width="140" height="26" fill="#17131F" opacity=".0"/>
+</g>
+<path class="ink l n" d="M150 232Q200 220 250 232L264 352Q200 366 136 352Z"/>
+<!-- belt -->
+<path class="ink l" d="M134 350Q200 366 266 350L282 402Q200 424 118 402Z" fill="#6B4CFF"/><path d="M236 358L266 350L282 402L250 410Z" fill="#4A31C4"/><path class="ink s n" d="M170 362L160 408M200 366L200 414M230 362L240 408"/>
+<path class="ink m" d="M138 340Q200 354 262 340L264 356Q200 370 136 356Z" fill="#17131F"/>
+<rect class="ink s" x="190" y="344" width="20" height="16" rx="3" fill="#FFB81A"/>
+
+<!-- right arm bent up to the grip -->
+<path class="ink l" d="M244 236Q280 244 292 276Q296 292 284 300L266 290Q262 270 240 262Z" fill="#FF7A2F"/>
+<path d="M270 262Q284 280 284 300L266 290Q264 276 256 268Z" fill="#C9541A"/>
+<path class="ink l" d="M284 300Q306 296 312 270L296 258Q288 272 270 276Z" fill="#FF7A2F"/>
+<!-- staff in the fist -->
+<g transform="translate(20 -8) rotate(14 290 262)">
+  <rect class="ink l" x="283" y="96" width="14" height="270" rx="7" fill="#7B4B2A"/>
+  <path d="M291 102L297 102L297 360L291 360Z" fill="#5A3519"/>
+  <path class="ink l" d="M268 108Q258 66 290 56Q322 66 312 108Q300 118 290 118Q280 118 268 108Z" fill="#FFD23F"/>
+  <circle class="ink m" cx="290" cy="84" r="14" fill="#7FE3D2"/><circle cx="285" cy="79" r="4.5" fill="#FFFFFF"/>
+  <path class="ink m n" d="M250 62L260 72M330 62L320 72M290 30L290 42" style="stroke:#FFD23F"/>
+</g>
+
+
+<path class="ink m" d="M290 244Q312 236 320 254Q322 272 304 278Q286 272 290 244Z" fill="#C98A55"/>
+<path class="ink s n" d="M298 250L312 250M298 258L314 258M299 266L312 266"/>
+<!-- scarf wrap -->
+<path class="ink l" d="M154 224Q200 244 248 224Q256 238 246 250Q200 266 156 250Q146 238 154 224Z" fill="#6B4CFF"/>
+<path d="M162 244Q200 258 242 244L246 250Q200 266 156 250Z" fill="#4A31C4"/>
+
+<g transform="translate(0 -16)">
+<!-- ears -->
+<path class="ink m" d="M134 150Q118 144 122 164Q126 180 140 176Z" fill="#C98A55"/>
+<path class="ink m" d="M266 150Q282 144 278 164Q274 180 260 176Z" fill="#A86A3C"/>
+
+<!-- head -->
+<path d="M134 146Q130 84 200 80Q270 84 266 146Q264 184 232 206L206 222Q200 225 194 222L168 206Q136 184 134 146Z" fill="#C98A55"/>
+<g clip-path="url(#face)"><path d="M236 70L290 70L290 230L206 230Q250 190 236 70Z" fill="#A86A3C"/></g>
+<path class="ink l n" d="M134 146Q130 84 200 80Q270 84 266 146Q264 184 232 206L206 222Q200 225 194 222L168 206Q136 184 134 146Z"/>
+
+<!-- eyes: big anime ovals -->
+<g>
+  <ellipse cx="172" cy="158" rx="17" ry="22" fill="#FFFFFF" class="ink s"/>
+  <ellipse cx="175" cy="161" rx="12" ry="17" fill="#8A5CFF"/><ellipse cx="175" cy="164" rx="7" ry="11" fill="#17131F"/>
+  <circle cx="169" cy="151" r="5.5" fill="#FFFFFF"/><circle cx="180" cy="170" r="2.6" fill="#FFFFFF"/>
+  <path class="ink ll n" d="M152 148Q168 132 192 142"/><path class="ink s n" d="M152 148L143 142M156 142L149 134"/>
+  <ellipse cx="230" cy="158" rx="16" ry="22" fill="#FFFFFF" class="ink s"/>
+  <ellipse cx="232" cy="161" rx="11.5" ry="17" fill="#8A5CFF"/><ellipse cx="232" cy="164" rx="7" ry="11" fill="#17131F"/>
+  <circle cx="226" cy="151" r="5.5" fill="#FFFFFF"/><circle cx="237" cy="170" r="2.6" fill="#FFFFFF"/>
+  <path class="ink ll n" d="M212 142Q234 132 250 148"/><path class="ink s n" d="M250 148L259 142M246 142L253 134"/>
+</g>
+<!-- brows -->
+<path class="ink l n" d="M150 128Q170 124 190 134"/><path class="ink l n" d="M212 134Q232 124 252 128"/>
+<!-- nose, mouth, blush -->
+<path class="ink s n" d="M202 180L198 186"/>
+<path class="ink m n" d="M184 198Q204 208 226 190"/><path class="ink s n" d="M226 190L230 184"/>
+<path class="ink s n" d="M150 186L156 180M158 188L164 182M242 186L248 180M250 188L256 182" stroke="#FF6B8B" style="stroke:#FF6B8B"/>
+<!-- front hair: swept bangs -->
+<path class="ink l" d="M128 156Q116 96 160 78Q200 62 244 78Q284 96 272 156L262 124Q240 140 214 112Q222 134 204 142Q172 146 152 118Q142 132 140 150Z" fill="#E8457A"/>
+<path d="M168 86Q200 74 234 86L228 98Q200 88 174 98Z" fill="#FF8FB3"/>
+<path class="ink m" d="M196 70Q190 48 210 36Q206 54 214 68Z" fill="#E8457A"/>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+node_modules/
+dist/
+build/
+target/
+*.log
+.DS_Store
+
+# Vendored DIVO core (fetched by scripts/sync-divo.sh, pinned in vendor/DIVO-SHA)
+vendor/divo/
+
+# Render artifacts
+packages/render/public/*.wav
+packages/render/public/lesson-assets/
+test-results/
+playwright-report/
+out/
+packages/render/scripts/render.mjs
+packages/lesson-package/scripts/package.mjs
+voice-cache/
+
+# Devin session artifacts
+.devin-files/
+shots/
+
+# Replit demo: authored course files are uploaded by hand, never committed
+private/

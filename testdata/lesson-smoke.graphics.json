@@ -1,0 +1,38 @@
+{
+  "sunlight_scatter": {
+    "type": "scheme",
+    "title": "Why the sky is blue",
+    "nodes": [
+      { "id": "sun", "label": "Sunlight" },
+      { "id": "air", "label": "Air molecules" },
+      { "id": "blue", "label": "Blue scatters" },
+      { "id": "eye", "label": "Your eye" }
+    ],
+    "edges": [
+      ["sun", "air"],
+      ["air", "blue"],
+      ["blue", "eye"]
+    ]
+  },
+  "scatter_by_color": {
+    "type": "chart",
+    "title": "Scattering by wavelength",
+    "unit": "%",
+    "series": [
+      { "label": "Violet", "value": 100 },
+      { "label": "Blue", "value": 90 },
+      { "label": "Green", "value": 55 },
+      { "label": "Red", "value": 20 }
+    ]
+  },
+  "try_it": {
+    "type": "steps",
+    "title": "See it yourself",
+    "steps": [
+      { "label": "Glass of water", "desc": "fill it" },
+      { "label": "Drop of milk", "desc": "stir" },
+      { "label": "Torch light", "desc": "from the side" },
+      { "label": "Look through", "desc": "blue haze" }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="1200" height="880">
+<defs><style>.ink{stroke:#17131F;stroke-linecap:round;stroke-linejoin:round}.l{stroke-width:6}.m{stroke-width:4.5}.s{stroke-width:3}.n{fill:none}.t{font:800 15px sans-serif;fill:#17131F;text-anchor:middle}</style></defs>
+<rect width="600" height="440" fill="#FFF3DC"/>
+<g id="tiles">
+<g fill="#FFD23F"><circle cx="100" cy="105" r="78"/><circle cx="500" cy="105" r="78"/><circle cx="300" cy="325" r="78"/></g>
+<g fill="#7FE3D2"><circle cx="300" cy="105" r="78"/><circle cx="100" cy="325" r="78"/><circle cx="500" cy="325" r="78"/></g>
+</g>
+<!-- sword -->
+<g transform="translate(100 105) rotate(40)">
+  <path class="ink l" d="M-11 -70L0 -94L11 -70L13 34L-13 34Z" fill="#EAF6FF"/><path d="M0 -88L11 -70L13 34L0 34Z" fill="#9DBDE6"/>
+  <path class="ink s n" d="M0 -64L0 26" style="stroke:#fff"/>
+  <rect class="ink l" x="-34" y="32" width="68" height="15" rx="7" fill="#FFB81A"/>
+  <rect class="ink l" x="-9" y="47" width="18" height="34" rx="6" fill="#7B4B2A"/><circle class="ink m" cx="0" cy="86" r="9" fill="#FF2E7E"/>
+</g>
+<path class="ink m n" d="M40 60L52 70M36 86L50 88" style="stroke:#fff"/>
+<!-- shield -->
+<g transform="translate(300 105)">
+  <path class="ink l" d="M-52 -54L0 -70L52 -54Q56 30 0 70Q-56 30 -52 -54Z" fill="#13BFC0"/>
+  <path d="M0 -70L52 -54Q56 30 0 70Z" fill="#0E8E90"/>
+  <path class="ink m" d="M-30 -36L0 -46L30 -36Q32 18 0 44Q-32 18 -30 -36Z" fill="#FFF8EC"/>
+  <path class="ink m" d="M0 -26l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#FFB81A"/>
+  <circle class="ink s" cx="-40" cy="-44" r="4" fill="#FFD23F"/><circle class="ink s" cx="40" cy="-44" r="4" fill="#FFD23F"/>
+</g>
+<!-- potion -->
+<g transform="translate(500 105)">
+  <path class="ink l" d="M-14 -62L14 -62L14 -30Q46 -10 46 26Q46 66 0 66Q-46 66 -46 26Q-46 -10 -14 -30Z" fill="#EAF6FF"/>
+  <path d="M-42 10Q-20 -4 0 10Q20 24 44 10Q50 62 0 64Q-50 62 -42 10Z" fill="#FF2E7E"/>
+  <path d="M20 16Q34 14 44 10Q50 62 0 64Q36 50 20 16Z" fill="#C4175C"/>
+  <path class="ink l n" d="M-14 -62L14 -62L14 -30Q46 -10 46 26Q46 66 0 66Q-46 66 -46 26Q-46 -10 -14 -30Z"/>
+  <rect class="ink l" x="-20" y="-78" width="40" height="18" rx="6" fill="#7B4B2A"/>
+  <path class="ink m" d="M0 22q-12-14-12-22a7 7 0 0 1 12-4a7 7 0 0 1 12 4q0 8-12 22z" fill="#FFF8EC"/>
+  <path class="ink s n" d="M-30 -6Q-34 8 -30 22" style="stroke:#fff"/>
+  <circle cx="18" cy="-44" r="4" fill="#FF2E7E" class="ink s"/><circle cx="30" cy="-66" r="6" fill="#FF2E7E" class="ink s"/>
+</g>
+<!-- staff -->
+<g transform="translate(100 325) rotate(20)">
+  <rect class="ink l" x="-7" y="-30" width="14" height="110" rx="7" fill="#7B4B2A"/><path d="M1 -26L7 -26L7 76L1 76Z" fill="#5A3519"/>
+  <path class="ink l" d="M-24 -30Q-34 -72 0 -82Q34 -72 24 -30Q12 -20 0 -20Q-12 -20 -24 -30Z" fill="#FFD23F"/>
+  <circle class="ink m" cx="0" cy="-54" r="15" fill="#6B4CFF"/><circle cx="-5" cy="-59" r="5" fill="#fff"/>
+</g>
+<path class="ink m n" d="M92 232L96 244M132 236L124 246M62 246L72 252" style="stroke:#6B4CFF"/>
+<!-- scroll (insight) -->
+<g transform="translate(300 325) rotate(-8)">
+  <path class="ink l" d="M-50 -46L44 -46L44 44L-50 44Z" fill="#FFF8EC"/><path d="M26 -46L44 -46L44 44L26 44Z" fill="#F0DDB8"/>
+  <rect class="ink l" x="-60" y="-60" width="114" height="20" rx="10" fill="#FFB81A"/><rect class="ink l" x="-60" y="38" width="114" height="20" rx="10" fill="#FFB81A"/>
+  <path class="ink s n" d="M-34 -22L24 -22M-34 -6L10 -6M-34 10L24 10M-34 26L-4 26"/>
+  <path class="ink m" d="M22 18l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#FF2E7E"/>
+</g>
+<!-- helmet -->
+<g transform="translate(500 325)">
+  <path class="ink l" d="M-56 30Q-60 -58 0 -62Q60 -58 56 30L30 36L30 -4L-30 -4L-30 36Z" fill="#EAF6FF"/>
+  <path d="M22 -58Q60 -44 56 30L30 36L30 -4L22 -4Z" fill="#9DBDE6"/>
+  <path class="ink l n" d="M-56 30Q-60 -58 0 -62Q60 -58 56 30L30 36L30 -4L-30 -4L-30 36Z"/>
+  <path class="ink l" d="M-8 -62Q0 -96 30 -92Q10 -80 8 -62Z" fill="#FF2E7E"/>
+  <rect class="ink m" x="-8" y="-4" width="16" height="34" fill="#EAF6FF"/>
+  <path class="ink m" d="M-58 6L-30 6L-30 20L-58 22Z" fill="#FFB81A"/><path class="ink m" d="M58 6L30 6L30 20L58 22Z" fill="#E8A21A"/>
+</g>
+<g class="t"><text x="100" y="208">Меч</text><text x="300" y="208">Щит</text><text x="500" y="208">Зелье</text><text x="100" y="428">Посох</text><text x="300" y="428">Свиток подсказки</text><text x="500" y="428">Шлем</text></g>
+</svg>

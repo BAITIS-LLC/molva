@@ -1,0 +1,3 @@
+-- Extensions the schema relies on (citext: case-insensitive e-mail).
+-- Replit Publish carries ordinary PostgreSQL types. Email normalization is
+-- enforced by the application and a unique lower(email) index (0088).

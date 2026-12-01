@@ -1,0 +1,50 @@
+.raid.immersive[data-battle-mode="roguelike"] { height:auto; min-height:100dvh; }
+.raid.immersive[data-battle-mode="roguelike"] .raid-boss { flex:1 0 auto; min-height:0; }
+.raid.immersive[data-battle-mode="roguelike"] .raid-arena { flex:none; height:auto; min-height:0; }
+.tower-board { display:flex; flex-direction:column; position:relative; z-index:3; width:min(100% - 32px,740px); margin:24px auto 100px; color:var(--comic-fg,var(--neel)); }
+.tower-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.tower-heading h2 { margin:0; font-family:var(--display); font-size:32px; }
+.tower-heading small { font-size:11px; font-weight:800; letter-spacing:.12em; }
+.tower-heading ol { list-style:none; display:flex; gap:8px; margin:0; padding:0; }
+.tower-heading li { display:grid; place-items:center; width:36px; height:40px; border:2px solid var(--comic-ink,var(--neel)); border-radius:6px; background:var(--comic-surface,var(--surface)); font-weight:800; }
+.tower-heading li[aria-current],.tower-heading li.done { background:var(--genda); color:var(--comic-ink,var(--neel)); }
+.tower-stats { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; margin:14px 0 0; padding:12px; background:var(--comic-ink,var(--neel)); color:var(--comic-surface,var(--surface)); border-radius:8px; font-size:13px; font-weight:700; }
+.tower-stats span { display:inline-flex; align-items:center; gap:5px; }
+.tower-stats { color:#fff8ec; }
+.tower-message { min-height:36px; margin:10px 0; padding:10px 12px; background:var(--comic-surface,var(--surface)); border-radius:6px; font-size:14px; }
+.tower-grid { order:2; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+button.tower-card { display:flex; flex-direction:column; align-items:stretch; justify-content:space-between; gap:6px; min-width:0; min-height:160px; padding:12px; margin:0; border:3px solid var(--comic-ink,var(--neel)); border-radius:12px; box-shadow:3px 4px 0 var(--comic-ink,var(--neel)); background:var(--comic-surface,var(--surface)); color:var(--comic-fg,var(--neel)); }
+button.tower-card:disabled { opacity:1; cursor:default; }
+button.tower-card:focus-visible { outline:4px solid var(--genda); outline-offset:3px; }
+button.tower-card:hover:not(:disabled) { translate:0 -3px; }
+.tower-card-top { display:flex; justify-content:space-between; gap:4px; font-size:14px; }
+.tower-card-top span { display:inline-flex; align-items:center; gap:3px; color:var(--rani); }
+.tower-card-art { display:grid; place-items:center; height:110px; color:var(--mor); }
+:root[data-art] .raid .raid-arena.arena-v2 .tower-card-art svg[data-model="monster"] { height:85px !important; width:auto !important; }
+.tower-card small { font-size:11px; line-height:1.3; }
+button.tower-card.tile-enemy { border-top:6px solid var(--rani); }
+button.tower-card.tile-stairs { background:var(--genda); color:var(--comic-ink,var(--neel)); }
+button.tower-card.tile-empty { background:transparent; box-shadow:none; border:2px dashed var(--comic-ink,var(--neel)); opacity:.4; }
+.tower-question { order:1; margin:0 0 20px; padding:20px; background:var(--comic-surface,var(--surface)); border:3px solid var(--comic-ink,var(--neel)); border-radius:12px; box-shadow:4px 5px 0 var(--comic-ink,var(--neel)); }
+.tower-question h3 { margin:8px 0 14px; font-size:24px; }
+.tower-question>div { display:flex; flex-wrap:wrap; gap:10px; }
+.tower-question button { flex:1; min-height:48px; margin:0; }
+.tower-question p { font-size:12px; margin:12px 0 0; }
+.tower-rest,.tower-summit { text-align:center; padding:28px; background:var(--comic-surface,var(--surface)); border-radius:12px; }
+.raid .raid-arena[data-battle-mode="roguelike"] { overflow:visible; }
+.raid-arena[data-battle-mode="roguelike"] .atlas-landscape { display:none; }
+:root[data-art] .raid.immersive[data-battle-mode="roguelike"] .raid-boss { background:var(--comic-surface,var(--surface)); }
+.tower-board { padding:20px; border:2px solid var(--comic-ink,var(--neel)); border-radius:16px; background:var(--surface-sunk); }
+.tower-card { transition:translate .15s ease; }
+.tower-card strong { overflow-wrap:anywhere; }
+@media(max-width:700px) {
+ .tower-board { width:calc(100% - 24px); margin-top:48px; padding:12px; }
+ .tower-heading h2 { font-size:26px; }
+ .tower-heading li { width:28px; height:32px; }
+ .tower-grid { gap:8px; }
+ button.tower-card { min-height:142px; padding:8px; }
+ .tower-card-top { font-size:12px; flex-wrap:wrap; }
+ .tower-card-art { height:75px; }
+ :root[data-art] .raid .raid-arena.arena-v2 .tower-card-art svg[data-model="monster"] { height:70px !important; }
+}
+@media(prefers-reduced-motion:reduce) { button.tower-card:hover:not(:disabled) { translate:none; } }

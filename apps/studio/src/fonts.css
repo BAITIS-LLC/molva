@@ -1,0 +1,12 @@
+/* V-8 Studio (copied from apps/classroom/src/fonts.css; same OFL files, bundled — no CDN). Originally V-1: Baloo 2 + Mukta shipped in the bundle — the offline class app never
+ * reaches for a CDN (Google Fonts, SIL OFL — docs/DONORS.md). */
+@font-face { font-family: "Baloo 2"; font-weight: 700; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/baloo2-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20BF; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/baloo2-800-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20BF; }
+@font-face { font-family: "Baloo 2"; font-weight: 700; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/baloo2-700-devanagari.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D; }
+@font-face { font-family: "Baloo 2"; font-weight: 800; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/baloo2-800-devanagari.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D; }
+@font-face { font-family: "Mukta"; font-weight: 400; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/mukta-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20BF; }
+@font-face { font-family: "Mukta"; font-weight: 600; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/mukta-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20BF; }
+@font-face { font-family: "Mukta"; font-weight: 700; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/mukta-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20BF; }
+@font-face { font-family: "Mukta"; font-weight: 400; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/mukta-400-devanagari.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D; }
+@font-face { font-family: "Mukta"; font-weight: 600; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/mukta-600-devanagari.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D; }
+@font-face { font-family: "Mukta"; font-weight: 700; font-display: swap; font-style: normal; src: url("../../classroom/public/fonts/mukta-700-devanagari.woff2") format("woff2"); unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D; }

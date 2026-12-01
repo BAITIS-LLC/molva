@@ -1,0 +1,10 @@
+{
+  "name": "МОЛВА — молодёжная лига видеоигр и анимации",
+  "short_name": "МОЛВА",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17181D",
+  "theme_color": "#17181D",
+  "icons": [{ "src": "/molva-mark.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

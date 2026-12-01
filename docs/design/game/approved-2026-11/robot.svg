@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -20 400 580" width="800" height="1160">
+<defs><style>.ink{stroke:#17131F;stroke-linecap:round;stroke-linejoin:round}.l{stroke-width:6}.ll{stroke-width:8}.m{stroke-width:4.5}.s{stroke-width:3}.n{fill:none}</style></defs>
+<rect y="-20" width="400" height="580" fill="#FFF3DC"/>
+<circle cx="200" cy="262" r="176" fill="#FFD23F"/>
+<!-- magic ring behind -->
+<circle cx="200" cy="230" r="150" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round"/>
+<g fill="#13BFC0"><path d="M60 120l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M344 96l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><path d="M350 400l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
+<ellipse cx="200" cy="524" rx="140" ry="15" fill="#17131F" opacity=".2"/>
+
+<!-- legs -->
+<path class="ink l" d="M132 384L120 452L176 452L182 392Z" fill="#3B3F8F"/><path d="M160 388L154 452L176 452L182 392Z" fill="#2A2C6B"/>
+<path class="ink l" d="M268 384L280 452L224 452L218 392Z" fill="#3B3F8F"/><path d="M252 388L262 452L280 452L268 384Z" fill="#2A2C6B"/>
+<circle class="ink m" cx="150" cy="420" r="11" fill="#FFD23F"/><circle class="ink m" cx="250" cy="420" r="11" fill="#FFD23F"/>
+<path class="ink l" d="M104 452L186 452Q196 480 190 508L92 508Q88 476 104 452Z" fill="#EAF6FF"/><path d="M160 454L186 452Q196 480 190 508L166 508Z" fill="#A9C6E8"/>
+<path class="ink l" d="M296 452L214 452Q204 480 210 508L308 508Q312 476 296 452Z" fill="#EAF6FF"/><path d="M276 454L296 452Q312 476 308 508L284 508Z" fill="#A9C6E8"/>
+<path class="ink m" d="M92 494L190 494L190 510L92 510Z" fill="#FF2E7E"/><path class="ink m" d="M210 494L308 494L308 510L210 510Z" fill="#FF2E7E"/>
+
+<!-- left arm: shield of light -->
+<path class="ink l" d="M96 220Q60 232 54 282L52 330L92 334L96 290Q100 268 112 258Z" fill="#EAF6FF"/>
+<circle class="ink l" cx="92" cy="216" r="30" fill="#FF2E7E"/><path d="M92 190A28 28 0 0 1 92 244Z" fill="#C4175C"/><circle class="ink m" cx="92" cy="216" r="10" fill="#FFD23F"/>
+<path class="ink l" d="M40 326L104 332L100 376Q70 392 40 370Z" fill="#3B3F8F"/>
+<path class="ink l" d="M22 300L70 282L118 300Q120 372 70 404Q20 372 22 300Z" fill="#7FE3D2" opacity=".92"/>
+<path class="ink m n" d="M70 300L70 384M40 330L100 330" style="stroke:#FFFFFF"/>
+
+<!-- right arm: big fist raised with rune -->
+<path class="ink l" d="M304 220Q346 214 354 170L358 130L318 122L312 164Q306 186 288 200Z" fill="#EAF6FF"/><path d="M338 126L358 130L354 170Q348 204 322 216Q340 180 338 126Z" fill="#A9C6E8"/>
+<circle class="ink l" cx="308" cy="216" r="30" fill="#FF2E7E"/><path d="M308 190A28 28 0 0 1 308 244Z" fill="#C4175C"/><circle class="ink m" cx="308" cy="216" r="10" fill="#FFD23F"/>
+<path class="ink l" d="M302 60Q340 44 372 62L378 112Q344 134 304 116Z" fill="#3B3F8F"/><path d="M350 54Q364 56 372 62L378 112Q366 122 352 126Z" fill="#2A2C6B"/>
+<path class="ink m n" d="M318 70L318 108M336 64L336 112M354 64L354 112"/>
+<path class="ink m n" d="M300 30L310 44M340 14L340 32M380 30L370 44" style="stroke:#13BFC0"/>
+
+<!-- torso -->
+<path class="ink l" d="M110 196L290 196L304 250L270 392L130 392L96 250Z" fill="#EAF6FF"/>
+<path d="M250 196L290 196L304 250L270 392L236 392Q270 300 250 196Z" fill="#A9C6E8"/>
+<path class="ink m" d="M118 206L282 206L274 232L126 232Z" fill="#13BFC0"/>
+<path class="ink m n" d="M140 330L170 380M260 330L230 380"/>
+<!-- crystal core -->
+<circle class="ink l" cx="200" cy="296" r="44" fill="#3B3F8F"/>
+<path class="ink m" d="M200 258L228 296L200 334L172 296Z" fill="#7FE3D2"/><path d="M200 258L228 296L200 334Z" fill="#2FBFA8"/><path d="M186 286L198 270L198 290Z" fill="#FFFFFF"/>
+<path class="ink s n" d="M162 296L148 296M238 296L252 296M200 248L200 240M200 344L200 352" style="stroke:#FFD23F"/>
+<!-- belt -->
+<path class="ink m" d="M128 372L272 372L268 396L132 396Z" fill="#17131F"/><rect class="ink s" x="186" y="374" width="28" height="20" rx="4" fill="#FFD23F"/>
+
+<!-- neck + head -->
+<rect class="ink l" x="180" y="170" width="40" height="30" fill="#3B3F8F"/>
+<path class="ink l" d="M116 80Q116 40 200 36Q284 40 284 80L278 150Q240 178 200 178Q160 178 122 150Z" fill="#EAF6FF"/>
+<path d="M250 40Q284 50 284 80L278 150Q262 164 244 170Q266 110 250 40Z" fill="#A9C6E8"/>
+<!-- visor -->
+<path class="ink l" d="M132 92L268 92L262 136Q200 152 138 136Z" fill="#17131F"/>
+<path d="M150 104L186 108L182 128L154 124Z" fill="#7FE3D2"/><path d="M250 104L214 108L218 128L246 124Z" fill="#7FE3D2"/>
+<path d="M156 108L170 110L168 116L156 114Z" fill="#FFFFFF"/><path d="M222 110L236 108L236 114L222 116Z" fill="#FFFFFF"/>
+<!-- crest, antenna-horns, wizard star -->
+<path class="ink l" d="M186 40L200 -6L214 40Z" fill="#FF2E7E"/>
+<path class="ink l" d="M118 84Q86 70 84 30Q110 40 130 64Z" fill="#FFD23F"/><path class="ink l" d="M282 84Q314 70 316 30Q290 40 270 64Z" fill="#FFD23F"/>
+<path class="ink m" d="M200 58l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#FFD23F"/>
+<path class="ink m n" d="M170 156L230 156"/><path class="ink s n" d="M184 156L184 166M200 156L200 168M216 156L216 166"/>
+<!-- scarf/cape -->
+<path class="ink l" d="M124 190Q200 214 276 190L282 206Q200 232 118 206Z" fill="#FF2E7E"/>
+</svg>

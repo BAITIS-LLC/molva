@@ -1,0 +1,38 @@
+{
+  "name": "@saitory/studio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "playwright test --reporter=line",
+    "predev": "node scripts/mocap-assets.mjs",
+    "prebuild": "node scripts/mocap-assets.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.1.1",
+    "@pixiv/three-vrm": "^3.5.5",
+    "@remotion/player": "^4.0.538",
+    "@saitory/avatar": "*",
+    "@saitory/i18n": "*",
+    "@saitory/infographics": "*",
+    "@saitory/lesson-format": "*",
+    "@saitory/lesson-package": "*",
+    "@saitory/presenter3d": "*",
+    "@saitory/render": "*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.538",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.6.3",
+    "vite": "^7.3.0"
+  }
+}

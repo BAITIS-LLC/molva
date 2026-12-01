@@ -1,0 +1,34 @@
+{
+  "name": "@saitory/render",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run --passWithNoTests",
+    "render": "esbuild scripts/render.ts --bundle --platform=node --format=esm --external:remotion --outfile=scripts/render.mjs && node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.5.5",
+    "@react-three/fiber": "^8.17.14",
+    "@remotion/three": "^4.0.538",
+    "@saitory/infographics": "*",
+    "@saitory/presenter3d": "*",
+    "@saitory/lesson-format": "*",
+    "@saitory/voice": "*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/renderer": "^4.0.538",
+    "@types/node": "^26.6.5",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^18.3.12",
+    "pngjs": "^5.0.0",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.12"
+  }
+}

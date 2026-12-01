@@ -1,0 +1,82 @@
+# Saitory Урок — dev/regional compose. Build contexts are the repo root
+# (npm workspaces need the root lockfile + packages/).
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: saitory
+      POSTGRES_PASSWORD: saitory-local
+      POSTGRES_DB: saitory
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U saitory"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  api:
+    build:
+      context: .
+      dockerfile: server/classroom/Dockerfile
+    environment:
+      PORT: "8787"
+      # production mode closes demo/test endpoints and refuses to boot without
+      # stable signing keys; override with NODE_ENV=development for local runs
+      NODE_ENV: ${NODE_ENV:-production}
+      DATABASE_URL: postgres://saitory:saitory-local@db:5432/saitory
+      REGION: ${REGION:?set REGION (us|eu|in|mena|latam|sea) — required, no silent default}
+      TRUST_PROXY: ${TRUST_PROXY:-}        # exact-IP allowlist for X-Forwarded-For
+      # OIDC_GOOGLE_ISSUER / OIDC_GOOGLE_JWKS / OIDC_GOOGLE_AUD — real SSO
+      # OIDC_STUB: "1"                     # dev-only synthetic SSO login
+      # Ed25519 key that signs knowledge cards + certificates (required in production;
+      # the public key is derived from it). See docs/ADR-CARDS.md.
+      CERT_PRIVATE_PEM: ${CERT_PRIVATE_PEM:-}
+      # previous platform keys (status "retired") and school issuer keys:
+      # [{"publicKey":"-----BEGIN PUBLIC KEY-----...","issuer":"school:<id>","status":"active"}]
+      CERT_TRUSTED_KEYS_JSON: ${CERT_TRUSTED_KEYS_JSON:-}
+      CARD_ISSUER_ID: ${CARD_ISSUER_ID:-}   # DID/URL you control, e.g. did:web:lessons.example.org
+      # CARD_LEGACY_SEAL: "1"               # ONE boot after upgrading: seal legacy unsigned card rows
+      CLASS_SERVER_PRIVATE_KEY: ${CLASS_SERVER_PRIVATE_KEY:-}   # or CLASS_SERVER_KEY_FILE (required in production)
+      # PACKAGE_KEYS_JSON — Studio package public keys
+      # SAITORY_<PROVIDER>_KEY / _ENDPOINT — author-key model endpoints (BC-8)
+      MEDIA_DIR: /data/media               # V-9d lesson videos (content-addressed files)
+      # MEDIA_SECRET — stable HMAC key for signed video URLs (else per-process, URLs die on restart)
+    volumes:
+      - media:/data/media
+    depends_on:
+      db:
+        condition: service_healthy   # migrations run in main.ts at boot
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8787/healthz || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    ports:
+      - "8787:8787"
+  classroom:
+    build:
+      context: .
+      dockerfile: apps/classroom/Dockerfile
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+  studio:
+    build:
+      context: .
+      dockerfile: apps/studio/Dockerfile
+    ports:
+      - "8081:80"
+  # REV-77 🟡: Kokoro TTS (Apache-2.0 weights) + render service — images are
+  # built from their own Dockerfiles when the voice/render pipeline lands
+  # (V-2 stubbed `voiceClient`/`renderClient` call these endpoints).
+  # voice:
+  #   build: { context: ./services/voice, dockerfile: Dockerfile }   # Kokoro-82M, CPU ok
+  #   ports: ["8790:8790"]
+  # render:
+  #   build: { context: ./services/render, dockerfile: Dockerfile }  # ffmpeg + Remotion stub
+  #   ports: ["8791:8791"]
+volumes:
+  dbdata:
+  media:

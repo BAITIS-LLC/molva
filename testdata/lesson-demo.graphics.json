@@ -1,0 +1,15 @@
+{
+  "sunlight_scatter": {
+    "type": "scheme",
+    "title": "Sunlight → air → eye",
+    "nodes": [
+      { "id": "sun", "label": "Sunlight" },
+      { "id": "air", "label": "Air molecules" },
+      { "id": "eye", "label": "Your eye" }
+    ],
+    "edges": [
+      ["sun", "air"],
+      ["air", "eye"]
+    ]
+  }
+}

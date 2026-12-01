@@ -1,0 +1,21 @@
+<!-- @dsCard group="Game" height=130 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;600&display=swap">
+<style>
+body{margin:0;background:var(--chalk);font-family:"Mukta",system-ui,sans-serif;color:var(--neel)}
+.wrap{display:flex;gap:16px;align-items:center;padding:24px;max-width:520px}
+.lvl{width:56px;height:56px;flex:none;position:relative;display:grid;place-items:center}
+.lvl::before{content:"";position:absolute;inset:8px;background:var(--genda);transform:rotate(45deg);border-radius:8px;box-shadow:0 0 0 4px rgba(245,164,0,.35)}
+.lvl b{position:relative;font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;font-size:24px;color:var(--on-genda)}
+.col{flex:1;min-width:0}
+.top{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--neel-muted)}
+.track{height:14px;background:var(--surface-sunk);border-radius:999px;overflow:hidden;margin:6px 0}
+.fill{height:100%;width:62.5%;background:var(--genda);border-radius:999px}
+.next{font-size:13px;color:var(--neel-muted)}
+.num{font-variant-numeric:tabular-nums}
+</style>
+<div class="wrap" role="group" aria-label="Level 7, 1,250 of 2,000 XP">
+<div class="lvl"><b>7</b></div>
+<div class="col"><div class="top"><span>Level 7</span><span class="num">1,250 / 2,000 XP</span></div>
+<div class="track"><div class="fill"></div></div>
+<div class="next">Level 8 unlocks a new outfit</div></div>
+</div>

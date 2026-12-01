@@ -1,0 +1,12 @@
+{
+  "sky_blue_q1": {
+    "question": "Why is the sunset red?",
+    "options": [
+      { "id": "a", "text": "Red light scatters the most" },
+      { "id": "b", "text": "Blue is scattered away on the long path" },
+      { "id": "c", "text": "The sun changes color at night" }
+    ],
+    "correct": "b",
+    "explanation": "Near the horizon light crosses much more air. Blue is scattered out along the way, so mostly red and orange reach your eyes."
+  }
+}

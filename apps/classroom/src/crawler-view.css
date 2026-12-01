@@ -1,0 +1,28 @@
+.raid.immersive[data-battle-mode="dungeon-crawler"] { height:auto; min-height:100dvh; }
+.raid.immersive[data-battle-mode="dungeon-crawler"] .raid-boss { flex:1 0 auto; }
+.raid.immersive[data-battle-mode="dungeon-crawler"] .raid-arena { height:auto; flex:none; }
+.crawler-view { position:relative; z-index:2; width:min(900px,calc(100% - 24px)); margin:48px auto 100px; color:var(--comic-fg,var(--neel)); }
+.crawler-scene { position:relative; overflow:hidden; border:4px solid var(--comic-ink,var(--neel)); border-radius:14px; background:#211c35; }
+.crawler-scene>svg { display:block; width:100%; height:auto; }
+.crawler-first-person-boss { position:absolute; left:50%; bottom:17%; transform:translateX(-50%); }
+:root[data-art] .raid .raid-arena.arena-v2 .crawler-first-person-boss svg[data-model="monster"] { width:100% !important; height:auto !important; }
+.crawler-compass { position:absolute; top:12px; left:50%; transform:translateX(-50%); padding:6px 14px; background:#211c35; color:#fff3dd; border-radius:4px; font-weight:800; font-size:12px; }
+.crawler-view>p,.crawler-view>details { background:var(--comic-surface,var(--surface)); padding:12px; border-radius:8px; }
+.crawler-controls { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); max-width:520px; margin:16px auto; gap:10px; }
+.crawler-controls button { min-height:48px; }
+.crawler-minimap { display:grid; gap:2px; margin-top:12px; }
+.crawler-minimap span { height:18px; font-size:12px; background:#fff3dd; color:#211c35; text-align:center; }
+.crawler-minimap .wall,.crawler-editor-grid .wall { background:#3a304c; color:#fff3dd; }
+.crawler-editor { margin:16px 0; padding:16px; border:2px solid var(--hairline); }
+.crawler-editor label { display:block; margin:10px 0; }
+.crawler-editor-grid { display:grid; gap:4px; margin:16px 0; }
+.crawler-editor-grid button { margin:0; padding:0; aspect-ratio:1; min-width:0; border-radius:4px; }
+.crawler-editor-grid button:disabled { opacity:.8; }
+.crawler-controls button { margin:0; padding:12px 8px; border-radius:8px; }
+.crawler-view summary { min-height:44px; display:flex; align-items:center; cursor:pointer; }
+.crawler-view button:focus-visible,.crawler-view summary:focus-visible,.crawler-editor button:focus-visible { outline:3px solid var(--mor); outline-offset:3px; }
+.crawler-editor-grid { overflow:auto; padding:4px; }
+.crawler-editor-grid button { min-height:44px; }
+@media(max-width:700px) { .crawler-view { margin-top:52px; } .crawler-compass { top:8px; font-size:11px; padding:4px 10px; } .crawler-controls { gap:6px; } }
+.raid-arena[data-battle-mode="dungeon-crawler"] .atlas-landscape { display:none; }
+:root[data-art] .raid.immersive[data-battle-mode="dungeon-crawler"] .raid-boss { background:var(--comic-surface,var(--surface)); color:var(--comic-fg,var(--neel)); }

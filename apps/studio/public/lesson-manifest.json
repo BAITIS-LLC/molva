@@ -1,0 +1,1204 @@
+{
+  "version": 1,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "durationFrames": 1950,
+  "title": "The Color of the Sky (smoke)",
+  "segments": [
+    {
+      "index": 0,
+      "beat": "Hook",
+      "line": 6,
+      "startFrame": 0,
+      "durationFrames": 300,
+      "presenter": "corner",
+      "screen": {
+        "kind": "text",
+        "args": "\"WHY IS THE SKY BLUE?\""
+      }
+    },
+    {
+      "index": 1,
+      "beat": "Why",
+      "line": 15,
+      "startFrame": 300,
+      "durationFrames": 300,
+      "presenter": "corner",
+      "screen": {
+        "kind": "infographic",
+        "args": "chart scatter_by_color"
+      }
+    },
+    {
+      "index": 2,
+      "beat": "Concept",
+      "line": 24,
+      "startFrame": 600,
+      "durationFrames": 300,
+      "presenter": "corner",
+      "screen": {
+        "kind": "infographic",
+        "args": "scheme sunlight_scatter"
+      }
+    },
+    {
+      "index": 3,
+      "beat": "Demo",
+      "line": 35,
+      "startFrame": 900,
+      "durationFrames": 300,
+      "presenter": "corner",
+      "screen": {
+        "kind": "ai-demo",
+        "args": "milk_tank_scatter"
+      }
+    },
+    {
+      "index": 4,
+      "beat": "Example",
+      "line": 45,
+      "startFrame": 1200,
+      "durationFrames": 300,
+      "presenter": "corner",
+      "screen": {
+        "kind": "infographic",
+        "args": "steps try_it"
+      }
+    },
+    {
+      "index": 5,
+      "beat": "Recap+Quiz",
+      "line": 54,
+      "startFrame": 1500,
+      "durationFrames": 450,
+      "presenter": "corner",
+      "screen": {
+        "kind": "quiz",
+        "args": "sunset_red"
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "startFrame": 0,
+      "endFrame": 300,
+      "text": "Look up at the sky on a clear day. Why is it blue?"
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 600,
+      "text": "Short waves scatter hardest — blue and violet most of all."
+    },
+    {
+      "startFrame": 600,
+      "endFrame": 750,
+      "text": "Sunlight looks white, but it is a mix of every color."
+    },
+    {
+      "startFrame": 750,
+      "endFrame": 900,
+      "text": "Air scatters short waves — blue — far more than red."
+    },
+    {
+      "startFrame": 900,
+      "endFrame": 1200,
+      "text": "Watch a beam in water with a drop of milk."
+    },
+    {
+      "startFrame": 1200,
+      "endFrame": 1500,
+      "text": "Try it at home with a glass, some milk and a torch."
+    },
+    {
+      "startFrame": 1500,
+      "endFrame": 1950,
+      "text": "Blue scatters most, red survives. Why is the sunset red?"
+    }
+  ],
+  "chapters": [
+    {
+      "frame": 0,
+      "title": "Hook"
+    },
+    {
+      "frame": 300,
+      "title": "Why"
+    },
+    {
+      "frame": 600,
+      "title": "Concept"
+    },
+    {
+      "frame": 900,
+      "title": "Demo"
+    },
+    {
+      "frame": 1200,
+      "title": "Example"
+    },
+    {
+      "frame": 1500,
+      "title": "Quiz"
+    }
+  ],
+  "speechWindows": [
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      20,
+      30
+    ],
+    [
+      30,
+      40
+    ],
+    [
+      40,
+      50
+    ],
+    [
+      50,
+      65
+    ]
+  ],
+  "visemes": [
+    {
+      "frame": 0,
+      "v": "X"
+    },
+    {
+      "frame": 4,
+      "v": "O"
+    },
+    {
+      "frame": 20,
+      "v": "X"
+    },
+    {
+      "frame": 27,
+      "v": "U"
+    },
+    {
+      "frame": 35,
+      "v": "M"
+    },
+    {
+      "frame": 43,
+      "v": "A"
+    },
+    {
+      "frame": 51,
+      "v": "X"
+    },
+    {
+      "frame": 66,
+      "v": "E"
+    },
+    {
+      "frame": 77,
+      "v": "X"
+    },
+    {
+      "frame": 85,
+      "v": "I"
+    },
+    {
+      "frame": 96,
+      "v": "O"
+    },
+    {
+      "frame": 104,
+      "v": "X"
+    },
+    {
+      "frame": 111,
+      "v": "A"
+    },
+    {
+      "frame": 122,
+      "v": "X"
+    },
+    {
+      "frame": 130,
+      "v": "E"
+    },
+    {
+      "frame": 138,
+      "v": "A"
+    },
+    {
+      "frame": 146,
+      "v": "X"
+    },
+    {
+      "frame": 157,
+      "v": "A"
+    },
+    {
+      "frame": 165,
+      "v": "I"
+    },
+    {
+      "frame": 181,
+      "v": "M"
+    },
+    {
+      "frame": 186,
+      "v": "X"
+    },
+    {
+      "frame": 190,
+      "v": "I"
+    },
+    {
+      "frame": 209,
+      "v": "X"
+    },
+    {
+      "frame": 216,
+      "v": "I"
+    },
+    {
+      "frame": 224,
+      "v": "X"
+    },
+    {
+      "frame": 231,
+      "v": "M"
+    },
+    {
+      "frame": 236,
+      "v": "X"
+    },
+    {
+      "frame": 240,
+      "v": "U"
+    },
+    {
+      "frame": 248,
+      "v": "E"
+    },
+    {
+      "frame": 300,
+      "v": "X"
+    },
+    {
+      "frame": 300,
+      "v": "X"
+    },
+    {
+      "frame": 308,
+      "v": "O"
+    },
+    {
+      "frame": 316,
+      "v": "X"
+    },
+    {
+      "frame": 327,
+      "v": "M"
+    },
+    {
+      "frame": 332,
+      "v": "A"
+    },
+    {
+      "frame": 340,
+      "v": "M"
+    },
+    {
+      "frame": 346,
+      "v": "E"
+    },
+    {
+      "frame": 354,
+      "v": "X"
+    },
+    {
+      "frame": 369,
+      "v": "A"
+    },
+    {
+      "frame": 377,
+      "v": "X"
+    },
+    {
+      "frame": 385,
+      "v": "E"
+    },
+    {
+      "frame": 393,
+      "v": "X"
+    },
+    {
+      "frame": 404,
+      "v": "A"
+    },
+    {
+      "frame": 412,
+      "v": "X"
+    },
+    {
+      "frame": 420,
+      "v": "E"
+    },
+    {
+      "frame": 428,
+      "v": "X"
+    },
+    {
+      "frame": 447,
+      "v": "M"
+    },
+    {
+      "frame": 453,
+      "v": "X"
+    },
+    {
+      "frame": 457,
+      "v": "U"
+    },
+    {
+      "frame": 465,
+      "v": "E"
+    },
+    {
+      "frame": 475,
+      "v": "A"
+    },
+    {
+      "frame": 484,
+      "v": "X"
+    },
+    {
+      "frame": 494,
+      "v": "M"
+    },
+    {
+      "frame": 500,
+      "v": "I"
+    },
+    {
+      "frame": 508,
+      "v": "O"
+    },
+    {
+      "frame": 516,
+      "v": "X"
+    },
+    {
+      "frame": 520,
+      "v": "E"
+    },
+    {
+      "frame": 528,
+      "v": "X"
+    },
+    {
+      "frame": 535,
+      "v": "M"
+    },
+    {
+      "frame": 540,
+      "v": "O"
+    },
+    {
+      "frame": 548,
+      "v": "X"
+    },
+    {
+      "frame": 559,
+      "v": "O"
+    },
+    {
+      "frame": 567,
+      "v": "M"
+    },
+    {
+      "frame": 575,
+      "v": "A"
+    },
+    {
+      "frame": 583,
+      "v": "X"
+    },
+    {
+      "frame": 600,
+      "v": "X"
+    },
+    {
+      "frame": 600,
+      "v": "X"
+    },
+    {
+      "frame": 602,
+      "v": "U"
+    },
+    {
+      "frame": 607,
+      "v": "X"
+    },
+    {
+      "frame": 611,
+      "v": "I"
+    },
+    {
+      "frame": 616,
+      "v": "X"
+    },
+    {
+      "frame": 626,
+      "v": "O"
+    },
+    {
+      "frame": 635,
+      "v": "X"
+    },
+    {
+      "frame": 641,
+      "v": "M"
+    },
+    {
+      "frame": 644,
+      "v": "X"
+    },
+    {
+      "frame": 646,
+      "v": "I"
+    },
+    {
+      "frame": 650,
+      "v": "X"
+    },
+    {
+      "frame": 653,
+      "v": "E"
+    },
+    {
+      "frame": 661,
+      "v": "M"
+    },
+    {
+      "frame": 664,
+      "v": "U"
+    },
+    {
+      "frame": 669,
+      "v": "X"
+    },
+    {
+      "frame": 673,
+      "v": "I"
+    },
+    {
+      "frame": 677,
+      "v": "X"
+    },
+    {
+      "frame": 681,
+      "v": "I"
+    },
+    {
+      "frame": 685,
+      "v": "X"
+    },
+    {
+      "frame": 689,
+      "v": "A"
+    },
+    {
+      "frame": 695,
+      "v": "M"
+    },
+    {
+      "frame": 698,
+      "v": "I"
+    },
+    {
+      "frame": 702,
+      "v": "X"
+    },
+    {
+      "frame": 706,
+      "v": "O"
+    },
+    {
+      "frame": 710,
+      "v": "M"
+    },
+    {
+      "frame": 715,
+      "v": "E"
+    },
+    {
+      "frame": 719,
+      "v": "M"
+    },
+    {
+      "frame": 722,
+      "v": "E"
+    },
+    {
+      "frame": 727,
+      "v": "X"
+    },
+    {
+      "frame": 729,
+      "v": "I"
+    },
+    {
+      "frame": 735,
+      "v": "X"
+    },
+    {
+      "frame": 737,
+      "v": "O"
+    },
+    {
+      "frame": 741,
+      "v": "X"
+    },
+    {
+      "frame": 744,
+      "v": "O"
+    },
+    {
+      "frame": 748,
+      "v": "X"
+    },
+    {
+      "frame": 755,
+      "v": "A"
+    },
+    {
+      "frame": 759,
+      "v": "I"
+    },
+    {
+      "frame": 764,
+      "v": "X"
+    },
+    {
+      "frame": 772,
+      "v": "A"
+    },
+    {
+      "frame": 776,
+      "v": "X"
+    },
+    {
+      "frame": 781,
+      "v": "E"
+    },
+    {
+      "frame": 785,
+      "v": "X"
+    },
+    {
+      "frame": 796,
+      "v": "O"
+    },
+    {
+      "frame": 800,
+      "v": "X"
+    },
+    {
+      "frame": 806,
+      "v": "M"
+    },
+    {
+      "frame": 809,
+      "v": "A"
+    },
+    {
+      "frame": 813,
+      "v": "M"
+    },
+    {
+      "frame": 816,
+      "v": "E"
+    },
+    {
+      "frame": 821,
+      "v": "X"
+    },
+    {
+      "frame": 829,
+      "v": "M"
+    },
+    {
+      "frame": 832,
+      "v": "X"
+    },
+    {
+      "frame": 834,
+      "v": "U"
+    },
+    {
+      "frame": 839,
+      "v": "E"
+    },
+    {
+      "frame": 849,
+      "v": "M"
+    },
+    {
+      "frame": 852,
+      "v": "A"
+    },
+    {
+      "frame": 856,
+      "v": "X"
+    },
+    {
+      "frame": 860,
+      "v": "M"
+    },
+    {
+      "frame": 863,
+      "v": "O"
+    },
+    {
+      "frame": 867,
+      "v": "X"
+    },
+    {
+      "frame": 870,
+      "v": "E"
+    },
+    {
+      "frame": 876,
+      "v": "X"
+    },
+    {
+      "frame": 880,
+      "v": "A"
+    },
+    {
+      "frame": 884,
+      "v": "X"
+    },
+    {
+      "frame": 890,
+      "v": "E"
+    },
+    {
+      "frame": 895,
+      "v": "X"
+    },
+    {
+      "frame": 900,
+      "v": "X"
+    },
+    {
+      "frame": 900,
+      "v": "M"
+    },
+    {
+      "frame": 905,
+      "v": "A"
+    },
+    {
+      "frame": 913,
+      "v": "X"
+    },
+    {
+      "frame": 928,
+      "v": "A"
+    },
+    {
+      "frame": 939,
+      "v": "M"
+    },
+    {
+      "frame": 945,
+      "v": "E"
+    },
+    {
+      "frame": 953,
+      "v": "A"
+    },
+    {
+      "frame": 961,
+      "v": "M"
+    },
+    {
+      "frame": 969,
+      "v": "I"
+    },
+    {
+      "frame": 977,
+      "v": "X"
+    },
+    {
+      "frame": 984,
+      "v": "M"
+    },
+    {
+      "frame": 989,
+      "v": "A"
+    },
+    {
+      "frame": 997,
+      "v": "X"
+    },
+    {
+      "frame": 1001,
+      "v": "E"
+    },
+    {
+      "frame": 1009,
+      "v": "X"
+    },
+    {
+      "frame": 1016,
+      "v": "M"
+    },
+    {
+      "frame": 1022,
+      "v": "I"
+    },
+    {
+      "frame": 1030,
+      "v": "X"
+    },
+    {
+      "frame": 1040,
+      "v": "A"
+    },
+    {
+      "frame": 1051,
+      "v": "X"
+    },
+    {
+      "frame": 1059,
+      "v": "O"
+    },
+    {
+      "frame": 1067,
+      "v": "M"
+    },
+    {
+      "frame": 1076,
+      "v": "O"
+    },
+    {
+      "frame": 1084,
+      "v": "M"
+    },
+    {
+      "frame": 1097,
+      "v": "I"
+    },
+    {
+      "frame": 1105,
+      "v": "X"
+    },
+    {
+      "frame": 1200,
+      "v": "X"
+    },
+    {
+      "frame": 1200,
+      "v": "X"
+    },
+    {
+      "frame": 1208,
+      "v": "I"
+    },
+    {
+      "frame": 1227,
+      "v": "X"
+    },
+    {
+      "frame": 1234,
+      "v": "A"
+    },
+    {
+      "frame": 1242,
+      "v": "X"
+    },
+    {
+      "frame": 1253,
+      "v": "O"
+    },
+    {
+      "frame": 1261,
+      "v": "M"
+    },
+    {
+      "frame": 1266,
+      "v": "E"
+    },
+    {
+      "frame": 1277,
+      "v": "M"
+    },
+    {
+      "frame": 1282,
+      "v": "I"
+    },
+    {
+      "frame": 1290,
+      "v": "X"
+    },
+    {
+      "frame": 1301,
+      "v": "A"
+    },
+    {
+      "frame": 1312,
+      "v": "X"
+    },
+    {
+      "frame": 1320,
+      "v": "A"
+    },
+    {
+      "frame": 1328,
+      "v": "X"
+    },
+    {
+      "frame": 1349,
+      "v": "O"
+    },
+    {
+      "frame": 1357,
+      "v": "M"
+    },
+    {
+      "frame": 1362,
+      "v": "E"
+    },
+    {
+      "frame": 1373,
+      "v": "M"
+    },
+    {
+      "frame": 1378,
+      "v": "I"
+    },
+    {
+      "frame": 1386,
+      "v": "X"
+    },
+    {
+      "frame": 1397,
+      "v": "A"
+    },
+    {
+      "frame": 1405,
+      "v": "X"
+    },
+    {
+      "frame": 1416,
+      "v": "A"
+    },
+    {
+      "frame": 1427,
+      "v": "X"
+    },
+    {
+      "frame": 1431,
+      "v": "O"
+    },
+    {
+      "frame": 1439,
+      "v": "X"
+    },
+    {
+      "frame": 1500,
+      "v": "X"
+    },
+    {
+      "frame": 1500,
+      "v": "M"
+    },
+    {
+      "frame": 1505,
+      "v": "X"
+    },
+    {
+      "frame": 1509,
+      "v": "U"
+    },
+    {
+      "frame": 1518,
+      "v": "E"
+    },
+    {
+      "frame": 1528,
+      "v": "X"
+    },
+    {
+      "frame": 1536,
+      "v": "A"
+    },
+    {
+      "frame": 1545,
+      "v": "X"
+    },
+    {
+      "frame": 1553,
+      "v": "E"
+    },
+    {
+      "frame": 1561,
+      "v": "X"
+    },
+    {
+      "frame": 1572,
+      "v": "M"
+    },
+    {
+      "frame": 1577,
+      "v": "O"
+    },
+    {
+      "frame": 1585,
+      "v": "X"
+    },
+    {
+      "frame": 1605,
+      "v": "E"
+    },
+    {
+      "frame": 1613,
+      "v": "X"
+    },
+    {
+      "frame": 1624,
+      "v": "U"
+    },
+    {
+      "frame": 1632,
+      "v": "X"
+    },
+    {
+      "frame": 1636,
+      "v": "M"
+    },
+    {
+      "frame": 1642,
+      "v": "I"
+    },
+    {
+      "frame": 1650,
+      "v": "M"
+    },
+    {
+      "frame": 1655,
+      "v": "E"
+    },
+    {
+      "frame": 1663,
+      "v": "X"
+    },
+    {
+      "frame": 1676,
+      "v": "M"
+    },
+    {
+      "frame": 1681,
+      "v": "X"
+    },
+    {
+      "frame": 1685,
+      "v": "I"
+    },
+    {
+      "frame": 1704,
+      "v": "X"
+    },
+    {
+      "frame": 1719,
+      "v": "E"
+    },
+    {
+      "frame": 1730,
+      "v": "X"
+    },
+    {
+      "frame": 1734,
+      "v": "U"
+    },
+    {
+      "frame": 1742,
+      "v": "X"
+    },
+    {
+      "frame": 1750,
+      "v": "E"
+    },
+    {
+      "frame": 1758,
+      "v": "X"
+    },
+    {
+      "frame": 1769,
+      "v": "E"
+    },
+    {
+      "frame": 1777,
+      "v": "X"
+    },
+    {
+      "frame": 1950,
+      "v": "X"
+    }
+  ],
+  "blinks": [
+    30,
+    166,
+    240,
+    346,
+    436,
+    549,
+    661,
+    744,
+    825,
+    938,
+    1061,
+    1184,
+    1295,
+    1406,
+    1511,
+    1584,
+    1695,
+    1810,
+    1897
+  ],
+  "gestures": [
+    {
+      "frame": 1026,
+      "durationFrames": 48,
+      "name": "point"
+    },
+    {
+      "frame": 1701,
+      "durationFrames": 48,
+      "name": "nod"
+    }
+  ],
+  "presenterName": "PRESENTER",
+  "objective": "Explain why the sky is blue.",
+  "music": {
+    "src": "music.wav",
+    "baseVolume": 0.1,
+    "duckVolume": 0.025
+  },
+  "narration": {
+    "src": "narration.wav"
+  },
+  "infographics": {
+    "sunlight_scatter": {
+      "type": "scheme",
+      "title": "Why the sky is blue",
+      "nodes": [
+        {
+          "id": "sun",
+          "label": "Sunlight"
+        },
+        {
+          "id": "air",
+          "label": "Air molecules"
+        },
+        {
+          "id": "blue",
+          "label": "Blue scatters"
+        },
+        {
+          "id": "eye",
+          "label": "Your eye"
+        }
+      ],
+      "edges": [
+        [
+          "sun",
+          "air"
+        ],
+        [
+          "air",
+          "blue"
+        ],
+        [
+          "blue",
+          "eye"
+        ]
+      ]
+    },
+    "scatter_by_color": {
+      "type": "chart",
+      "title": "Scattering by wavelength",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Violet",
+          "value": 100
+        },
+        {
+          "label": "Blue",
+          "value": 90
+        },
+        {
+          "label": "Green",
+          "value": 55
+        },
+        {
+          "label": "Red",
+          "value": 20
+        }
+      ]
+    },
+    "try_it": {
+      "type": "steps",
+      "title": "See it yourself",
+      "steps": [
+        {
+          "label": "Glass of water",
+          "desc": "fill it"
+        },
+        {
+          "label": "Drop of milk",
+          "desc": "stir"
+        },
+        {
+          "label": "Torch light",
+          "desc": "from the side"
+        },
+        {
+          "label": "Look through",
+          "desc": "blue haze"
+        }
+      ]
+    }
+  },
+  "quizzes": {
+    "sunset_red": {
+      "question": "Why is the sunset red?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Red light scatters the most"
+        },
+        {
+          "id": "b",
+          "text": "Blue is scattered away on the long path"
+        },
+        {
+          "id": "c",
+          "text": "The sun changes color at night"
+        }
+      ],
+      "correct": "b",
+      "explanation": "Near the horizon light crosses much more air. Blue is scattered out along the way, so mostly red and orange reach your eyes."
+    }
+  }
+}

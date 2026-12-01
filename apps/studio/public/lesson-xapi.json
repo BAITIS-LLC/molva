@@ -1,0 +1,126 @@
+[
+  {
+    "actor": {
+      "name": "Demo Learner",
+      "mbox": "mailto:demo@example.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/attempted",
+      "display": {
+        "en-US": "attempted"
+      }
+    },
+    "object": {
+      "id": "https://example.com/lessons/The%20Color%20of%20the%20Sky%20(smoke)",
+      "definition": {
+        "name": {
+          "en-US": "The Color of the Sky (smoke)"
+        },
+        "type": "http://adlnet.gov/expapi/activities/lesson"
+      }
+    },
+    "timestamp": "2026-01-01T00:00:00Z"
+  },
+  {
+    "actor": {
+      "name": "Demo Learner",
+      "mbox": "mailto:demo@example.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/answered",
+      "display": {
+        "en-US": "answered"
+      }
+    },
+    "object": {
+      "id": "https://example.com/lessons/The%20Color%20of%20the%20Sky%20(smoke)/quiz/sunset_red",
+      "definition": {
+        "name": {
+          "en-US": "Why is the sunset red?"
+        },
+        "type": "http://adlnet.gov/expapi/activities/cmi.interaction"
+      }
+    },
+    "result": {
+      "response": "b",
+      "success": true,
+      "extensions": {
+        "https://example.com/ext/quiz": {
+          "correct": "b",
+          "options": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      }
+    },
+    "context": {
+      "contextActivities": {
+        "parent": [
+          {
+            "id": "https://example.com/lessons/The%20Color%20of%20the%20Sky%20(smoke)"
+          }
+        ]
+      }
+    },
+    "timestamp": "2026-01-01T00:00:00Z"
+  },
+  {
+    "actor": {
+      "name": "Demo Learner",
+      "mbox": "mailto:demo@example.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/completed",
+      "display": {
+        "en-US": "completed"
+      }
+    },
+    "object": {
+      "id": "https://example.com/lessons/The%20Color%20of%20the%20Sky%20(smoke)",
+      "definition": {
+        "name": {
+          "en-US": "The Color of the Sky (smoke)"
+        },
+        "type": "http://adlnet.gov/expapi/activities/lesson"
+      }
+    },
+    "result": {
+      "completion": true,
+      "duration": "PT65S"
+    },
+    "timestamp": "2026-01-01T00:00:00Z"
+  },
+  {
+    "actor": {
+      "name": "Demo Learner",
+      "mbox": "mailto:demo@example.com"
+    },
+    "verb": {
+      "id": "http://adlnet.gov/expapi/verbs/passed",
+      "display": {
+        "en-US": "passed"
+      }
+    },
+    "object": {
+      "id": "https://example.com/lessons/The%20Color%20of%20the%20Sky%20(smoke)",
+      "definition": {
+        "name": {
+          "en-US": "The Color of the Sky (smoke)"
+        },
+        "type": "http://adlnet.gov/expapi/activities/lesson"
+      }
+    },
+    "result": {
+      "success": true,
+      "score": {
+        "scaled": 1,
+        "raw": 100,
+        "min": 0,
+        "max": 100
+      }
+    },
+    "timestamp": "2026-01-01T00:00:00Z"
+  }
+]

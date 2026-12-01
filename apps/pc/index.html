@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Урок — PC</title>
+  <style>body{font-family:system-ui;background:#141414;color:#e5e7eb;max-width:640px;margin:3em auto}
+  input,button{font:inherit;margin:.3em 0;padding:.5em} #out{white-space:pre-wrap;background:#1e1e1e;padding:1em;border-radius:8px}</style></head>
+  <body>
+    <h1>Урок</h1>
+    <section id="pairing">
+      <h2>Pair with class server</h2>
+      <input id="serverUrl" placeholder="http://192.168.1.10:8780" size="36"><br>
+      <input id="code" placeholder="PAIRING CODE" size="16">
+      <input id="certShort" placeholder="cert fingerprint (class screen)" size="24">
+      <button id="pairBtn">Pair</button>
+    </section>
+    <section id="paired" style="display:none">
+      <h2>Device paired</h2>
+      <button id="pushBtn">Push progress</button>
+      <button id="latestBtn">Check bundle update</button>
+    </section>
+    <pre id="out"></pre>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
